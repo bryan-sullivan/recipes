@@ -2,13 +2,12 @@
   "schema_version": 2,
   "program": "Our Adventure — Health Journey",
   "source": {
-    "file": "Health Journey/Plan.md",
-    "source_sha256": "da33bcba446a2a10e75c43adf32c4b1088ac9f796a01edcb4245bc006507c0a9",
-    "source_snapshot": "2026-11-01",
-    "status": "reviewed Obsidian export; not a live connection"
+    "file": "training/plan.json",
+    "source_snapshot": "2026-11-29",
+    "status": "website-managed schedule"
   },
   "block_start": "2026-11-03",
-  "block_end": "2026-11-30",
+  "block_end": "2027-01-04",
   "timezone": "America/New_York",
   "week_start": "Tuesday",
   "goals": [
@@ -60,6 +59,51 @@
       "thursday_intervals": "Repeat or walk only",
       "long_outing": "45–50 min easy walk",
       "focus": "Recovery and honest reassessment"
+    },
+    {
+      "number": 5,
+      "start": "2026-12-01",
+      "end": "2026-12-07",
+      "tuesday_intervals": "1 min easy jog / 2 min walk × 8",
+      "thursday_intervals": "1 min easy jog / 2 min walk × 8, or easy walk only",
+      "long_outing": "55–60 min easy walk",
+      "focus": "Hold the baseline during a busy week; use easier options freely"
+    },
+    {
+      "number": 6,
+      "start": "2026-12-08",
+      "end": "2026-12-14",
+      "tuesday_intervals": "75 sec easy jog / 105 sec walk × 8, if recovered",
+      "thursday_intervals": "75 sec easy jog / 105 sec walk × 8, if recovered",
+      "long_outing": "60–65 min easy walk",
+      "focus": "Increase time jogging, not speed"
+    },
+    {
+      "number": 7,
+      "start": "2026-12-15",
+      "end": "2026-12-21",
+      "tuesday_intervals": "75 sec easy jog / 105 sec walk × 8",
+      "thursday_intervals": "90 sec easy jog / 90 sec walk × 8, only if recovered; otherwise repeat Tuesday",
+      "long_outing": "65–70 min easy walk",
+      "focus": "Build endurance; keep the pace conversational"
+    },
+    {
+      "number": 8,
+      "start": "2026-12-22",
+      "end": "2026-12-28",
+      "tuesday_intervals": "1 min easy jog / 2 min walk × 7–8",
+      "thursday_intervals": "1 min easy jog / 2 min walk × 7–8, or walk only",
+      "long_outing": "50–55 min easy walk",
+      "focus": "Holiday recovery; no missed-session makeups"
+    },
+    {
+      "number": 9,
+      "start": "2026-12-29",
+      "end": "2027-01-04",
+      "tuesday_intervals": "90 sec easy jog / 90 sec walk × 8, if recovered",
+      "thursday_intervals": "90 sec easy jog / 90 sec walk × 8, if recovered",
+      "long_outing": "65–70 min easy walk",
+      "focus": "Return to the previous build level if comfortable"
     }
   ],
   "days": {
@@ -678,7 +722,785 @@
         "optional": true,
         "source_checklist": "Peloton Stretch — 5 min planned (optional on minimum day)"
       }
+    ],
+    "2026-12-01": [
+      {
+        "key": "steady",
+        "title": "Tread Walk + Run / Walk",
+        "type": "Tread",
+        "duration": "34 min",
+        "detail": "1 min easy jog / 2 min walk × 8. 5 min easy walking warm-up and 5 min cooldown. Keep jogging conversational; ignore speed and hill prompts. Repeat the prior comfortable ratio or walk if sore or unusually fatigued. Each person may choose their own pace.",
+        "minimum": "10–15 min comfortable Tread walk",
+        "optional": false,
+        "source_checklist": "Tread Walk + Run / Walk — easy intervals with warm-up and cooldown; walking-only is always valid"
+      },
+      {
+        "key": "tue-stretch",
+        "title": "Peloton Stretch",
+        "type": "Mobility",
+        "duration": "5 min",
+        "detail": "Peloton Stretch — 5 min planned (optional on minimum day)",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Peloton Stretch — 5 min planned (optional on minimum day)"
+      }
+    ],
+    "2026-12-02": [
+      {
+        "key": "strength-wed",
+        "title": "Peloton Beginner Strength",
+        "type": "Strength",
+        "duration": "20–25 min",
+        "detail": "Peloton Beginner Strength — 20–25 min planned; 10 min light strength or mobility minimum. Focus on controlled squats or supported step-ups, hinges, calf raises and core. Leave 2–3 comfortable reps in reserve; keep loads steady during progression and recovery weeks.",
+        "minimum": "10 min beginner strength",
+        "optional": false,
+        "source_checklist": "Peloton Beginner Strength — 20–25 min planned; 10 min light strength or mobility minimum"
+      },
+      {
+        "key": "wed-mobility",
+        "title": "Peloton Mobility / Stretch",
+        "type": "Mobility",
+        "duration": "5 min",
+        "detail": "Peloton Mobility / Stretch — 5 min planned (optional on minimum day)",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Peloton Mobility / Stretch — 5 min planned (optional on minimum day)"
+      }
+    ],
+    "2026-12-03": [
+      {
+        "key": "intervals",
+        "title": "Tread Walk + Run / Walk",
+        "type": "Tread",
+        "duration": "34 min",
+        "detail": "1 min easy jog / 2 min walk × 8, or easy walk only. 5 min easy walking warm-up and 5 min cooldown. Keep jogging conversational; ignore speed and hill prompts. Repeat the prior comfortable ratio or walk if sore or unusually fatigued. Each person may choose their own pace. Busy-day option: take a short comfortable walk or rest instead.",
+        "minimum": "10–15 min comfortable walk",
+        "optional": false,
+        "source_checklist": "Tread Walk + Run / Walk — easy intervals with warm-up and cooldown; walking-only is always valid"
+      },
+      {
+        "key": "thu-stretch",
+        "title": "Peloton Stretch",
+        "type": "Mobility",
+        "duration": "5 min",
+        "detail": "Peloton Stretch — 5 min planned (optional on minimum day)",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Peloton Stretch — 5 min planned (optional on minimum day)"
+      }
+    ],
+    "2026-12-04": [
+      {
+        "key": "bike",
+        "title": "Optional Peloton Bike Low Impact",
+        "type": "Bike",
+        "duration": "15–20 min",
+        "detail": "Optional Peloton Bike Low Impact — 15–20 min easy (full rest / dog walk is fine)",
+        "minimum": "Dog walk or full rest",
+        "optional": true,
+        "source_checklist": "Optional Peloton Bike Low Impact — 15–20 min easy (full rest / dog walk is fine)"
+      },
+      {
+        "key": "fri-stretch",
+        "title": "Optional Peloton Stretch / Meditation",
+        "type": "Mobility",
+        "duration": "5 min",
+        "detail": "Optional Peloton Stretch / Meditation — 5 min",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Optional Peloton Stretch / Meditation — 5 min"
+      }
+    ],
+    "2026-12-05": [
+      {
+        "key": "sat-recovery",
+        "title": "Recovery: easy dog walk or full rest",
+        "type": "Recovery",
+        "duration": "As needed",
+        "detail": "Recovery: easy dog walk or full rest — no required extra session",
+        "minimum": "Rest",
+        "optional": true,
+        "source_checklist": "Recovery: easy dog walk or full rest — no required extra session"
+      },
+      {
+        "key": "sat-mobility",
+        "title": "Optional Peloton Mobility / Meditation",
+        "type": "Mobility",
+        "duration": "5–10 min",
+        "detail": "Optional Peloton Mobility / Meditation — 5–10 min",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Optional Peloton Mobility / Meditation — 5–10 min"
+      }
+    ],
+    "2026-12-06": [
+      {
+        "key": "long-walk-nov",
+        "title": "Outdoor long walk",
+        "type": "Long",
+        "duration": "55–60 min",
+        "detail": "55–60 min easy walk. Flat or gently rolling route; take breaks as needed. Shorten if sore or tired; no running required.",
+        "minimum": "20–30 min easy walk",
+        "optional": false,
+        "source_checklist": "Outdoor long walk — conversational pace; dog walk may count"
+      },
+      {
+        "key": "sun-stretch",
+        "title": "Optional Peloton Stretch / Mobility",
+        "type": "Mobility",
+        "duration": "5–10 min",
+        "detail": "Optional Peloton Stretch / Mobility — 5–10 min",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Optional Peloton Stretch / Mobility — 5–10 min"
+      }
+    ],
+    "2026-12-07": [
+      {
+        "key": "mon-strength",
+        "title": "Peloton Beginner Full Body / Strength for Runners",
+        "type": "Strength",
+        "duration": "20–25 min",
+        "detail": "Peloton Beginner Full Body / Strength for Runners — 20–25 min planned; 10 min light strength or mobility minimum. Focus on controlled squats or supported step-ups, hinges, calf raises and core. Leave 2–3 comfortable reps in reserve; keep loads steady during progression and recovery weeks.",
+        "minimum": "10 min light strength or mobility",
+        "optional": false,
+        "source_checklist": "Peloton Beginner Full Body / Strength for Runners — 20–25 min planned; 10 min light strength or mobility minimum"
+      },
+      {
+        "key": "mon-stretch",
+        "title": "Peloton Stretch",
+        "type": "Mobility",
+        "duration": "5 min",
+        "detail": "Peloton Stretch — 5 min planned (optional on minimum day)",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Peloton Stretch — 5 min planned (optional on minimum day)"
+      }
+    ],
+    "2026-12-08": [
+      {
+        "key": "steady",
+        "title": "Tread Walk + Run / Walk",
+        "type": "Tread",
+        "duration": "34 min",
+        "detail": "75 sec easy jog / 105 sec walk × 8, if recovered. 5 min easy walking warm-up and 5 min cooldown. Keep jogging conversational; ignore speed and hill prompts. Repeat the prior comfortable ratio or walk if sore or unusually fatigued. Each person may choose their own pace.",
+        "minimum": "10–15 min comfortable Tread walk",
+        "optional": false,
+        "source_checklist": "Tread Walk + Run / Walk — easy intervals with warm-up and cooldown; walking-only is always valid"
+      },
+      {
+        "key": "tue-stretch",
+        "title": "Peloton Stretch",
+        "type": "Mobility",
+        "duration": "5 min",
+        "detail": "Peloton Stretch — 5 min planned (optional on minimum day)",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Peloton Stretch — 5 min planned (optional on minimum day)"
+      }
+    ],
+    "2026-12-09": [
+      {
+        "key": "strength-wed",
+        "title": "Peloton Beginner Strength",
+        "type": "Strength",
+        "duration": "20–25 min",
+        "detail": "Peloton Beginner Strength — 20–25 min planned; 10 min light strength or mobility minimum. Focus on controlled squats or supported step-ups, hinges, calf raises and core. Leave 2–3 comfortable reps in reserve; keep loads steady during progression and recovery weeks.",
+        "minimum": "10 min beginner strength",
+        "optional": false,
+        "source_checklist": "Peloton Beginner Strength — 20–25 min planned; 10 min light strength or mobility minimum"
+      },
+      {
+        "key": "wed-mobility",
+        "title": "Peloton Mobility / Stretch",
+        "type": "Mobility",
+        "duration": "5 min",
+        "detail": "Peloton Mobility / Stretch — 5 min planned (optional on minimum day)",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Peloton Mobility / Stretch — 5 min planned (optional on minimum day)"
+      }
+    ],
+    "2026-12-10": [
+      {
+        "key": "intervals",
+        "title": "Tread Walk + Run / Walk",
+        "type": "Tread",
+        "duration": "34 min",
+        "detail": "75 sec easy jog / 105 sec walk × 8, if recovered. 5 min easy walking warm-up and 5 min cooldown. Keep jogging conversational; ignore speed and hill prompts. Repeat the prior comfortable ratio or walk if sore or unusually fatigued. Each person may choose their own pace.",
+        "minimum": "10–15 min comfortable walk",
+        "optional": false,
+        "source_checklist": "Tread Walk + Run / Walk — easy intervals with warm-up and cooldown; walking-only is always valid"
+      },
+      {
+        "key": "thu-stretch",
+        "title": "Peloton Stretch",
+        "type": "Mobility",
+        "duration": "5 min",
+        "detail": "Peloton Stretch — 5 min planned (optional on minimum day)",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Peloton Stretch — 5 min planned (optional on minimum day)"
+      }
+    ],
+    "2026-12-11": [
+      {
+        "key": "bike",
+        "title": "Optional Peloton Bike Low Impact",
+        "type": "Bike",
+        "duration": "15–20 min",
+        "detail": "Optional Peloton Bike Low Impact — 15–20 min easy (full rest / dog walk is fine)",
+        "minimum": "Dog walk or full rest",
+        "optional": true,
+        "source_checklist": "Optional Peloton Bike Low Impact — 15–20 min easy (full rest / dog walk is fine)"
+      },
+      {
+        "key": "fri-stretch",
+        "title": "Optional Peloton Stretch / Meditation",
+        "type": "Mobility",
+        "duration": "5 min",
+        "detail": "Optional Peloton Stretch / Meditation — 5 min",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Optional Peloton Stretch / Meditation — 5 min"
+      }
+    ],
+    "2026-12-12": [
+      {
+        "key": "sat-recovery",
+        "title": "Recovery: easy dog walk or full rest",
+        "type": "Recovery",
+        "duration": "As needed",
+        "detail": "Recovery: easy dog walk or full rest — no required extra session",
+        "minimum": "Rest",
+        "optional": true,
+        "source_checklist": "Recovery: easy dog walk or full rest — no required extra session"
+      },
+      {
+        "key": "sat-mobility",
+        "title": "Optional Peloton Mobility / Meditation",
+        "type": "Mobility",
+        "duration": "5–10 min",
+        "detail": "Optional Peloton Mobility / Meditation — 5–10 min",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Optional Peloton Mobility / Meditation — 5–10 min"
+      }
+    ],
+    "2026-12-13": [
+      {
+        "key": "long-walk-nov",
+        "title": "Outdoor long walk",
+        "type": "Long",
+        "duration": "60–65 min",
+        "detail": "60–65 min easy walk. Flat or gently rolling route; take breaks as needed. Shorten if sore or tired; no running required.",
+        "minimum": "20–30 min easy walk",
+        "optional": false,
+        "source_checklist": "Outdoor long walk — conversational pace; dog walk may count"
+      },
+      {
+        "key": "sun-stretch",
+        "title": "Optional Peloton Stretch / Mobility",
+        "type": "Mobility",
+        "duration": "5–10 min",
+        "detail": "Optional Peloton Stretch / Mobility — 5–10 min",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Optional Peloton Stretch / Mobility — 5–10 min"
+      }
+    ],
+    "2026-12-14": [
+      {
+        "key": "mon-strength",
+        "title": "Peloton Beginner Full Body / Strength for Runners",
+        "type": "Strength",
+        "duration": "20–25 min",
+        "detail": "Peloton Beginner Full Body / Strength for Runners — 20–25 min planned; 10 min light strength or mobility minimum. Focus on controlled squats or supported step-ups, hinges, calf raises and core. Leave 2–3 comfortable reps in reserve; keep loads steady during progression and recovery weeks.",
+        "minimum": "10 min light strength or mobility",
+        "optional": false,
+        "source_checklist": "Peloton Beginner Full Body / Strength for Runners — 20–25 min planned; 10 min light strength or mobility minimum"
+      },
+      {
+        "key": "mon-stretch",
+        "title": "Peloton Stretch",
+        "type": "Mobility",
+        "duration": "5 min",
+        "detail": "Peloton Stretch — 5 min planned (optional on minimum day)",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Peloton Stretch — 5 min planned (optional on minimum day)"
+      }
+    ],
+    "2026-12-15": [
+      {
+        "key": "steady",
+        "title": "Tread Walk + Run / Walk",
+        "type": "Tread",
+        "duration": "34 min",
+        "detail": "75 sec easy jog / 105 sec walk × 8. 5 min easy walking warm-up and 5 min cooldown. Keep jogging conversational; ignore speed and hill prompts. Repeat the prior comfortable ratio or walk if sore or unusually fatigued. Each person may choose their own pace.",
+        "minimum": "10–15 min comfortable Tread walk",
+        "optional": false,
+        "source_checklist": "Tread Walk + Run / Walk — easy intervals with warm-up and cooldown; walking-only is always valid"
+      },
+      {
+        "key": "tue-stretch",
+        "title": "Peloton Stretch",
+        "type": "Mobility",
+        "duration": "5 min",
+        "detail": "Peloton Stretch — 5 min planned (optional on minimum day)",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Peloton Stretch — 5 min planned (optional on minimum day)"
+      }
+    ],
+    "2026-12-16": [
+      {
+        "key": "strength-wed",
+        "title": "Peloton Beginner Strength",
+        "type": "Strength",
+        "duration": "20–25 min",
+        "detail": "Peloton Beginner Strength — 20–25 min planned; 10 min light strength or mobility minimum. Focus on controlled squats or supported step-ups, hinges, calf raises and core. Leave 2–3 comfortable reps in reserve; keep loads steady during progression and recovery weeks.",
+        "minimum": "10 min beginner strength",
+        "optional": false,
+        "source_checklist": "Peloton Beginner Strength — 20–25 min planned; 10 min light strength or mobility minimum"
+      },
+      {
+        "key": "wed-mobility",
+        "title": "Peloton Mobility / Stretch",
+        "type": "Mobility",
+        "duration": "5 min",
+        "detail": "Peloton Mobility / Stretch — 5 min planned (optional on minimum day)",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Peloton Mobility / Stretch — 5 min planned (optional on minimum day)"
+      }
+    ],
+    "2026-12-17": [
+      {
+        "key": "intervals",
+        "title": "Tread Walk + Run / Walk",
+        "type": "Tread",
+        "duration": "34 min",
+        "detail": "90 sec easy jog / 90 sec walk × 8, only if recovered; otherwise repeat Tuesday. 5 min easy walking warm-up and 5 min cooldown. Keep jogging conversational; ignore speed and hill prompts. Repeat the prior comfortable ratio or walk if sore or unusually fatigued. Each person may choose their own pace.",
+        "minimum": "10–15 min comfortable walk",
+        "optional": false,
+        "source_checklist": "Tread Walk + Run / Walk — easy intervals with warm-up and cooldown; walking-only is always valid"
+      },
+      {
+        "key": "thu-stretch",
+        "title": "Peloton Stretch",
+        "type": "Mobility",
+        "duration": "5 min",
+        "detail": "Peloton Stretch — 5 min planned (optional on minimum day)",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Peloton Stretch — 5 min planned (optional on minimum day)"
+      }
+    ],
+    "2026-12-18": [
+      {
+        "key": "bike",
+        "title": "Optional Peloton Bike Low Impact",
+        "type": "Bike",
+        "duration": "15–20 min",
+        "detail": "Optional Peloton Bike Low Impact — 15–20 min easy (full rest / dog walk is fine)",
+        "minimum": "Dog walk or full rest",
+        "optional": true,
+        "source_checklist": "Optional Peloton Bike Low Impact — 15–20 min easy (full rest / dog walk is fine)"
+      },
+      {
+        "key": "fri-stretch",
+        "title": "Optional Peloton Stretch / Meditation",
+        "type": "Mobility",
+        "duration": "5 min",
+        "detail": "Optional Peloton Stretch / Meditation — 5 min",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Optional Peloton Stretch / Meditation — 5 min"
+      }
+    ],
+    "2026-12-19": [
+      {
+        "key": "sat-recovery",
+        "title": "Recovery: easy dog walk or full rest",
+        "type": "Recovery",
+        "duration": "As needed",
+        "detail": "Recovery: easy dog walk or full rest — no required extra session",
+        "minimum": "Rest",
+        "optional": true,
+        "source_checklist": "Recovery: easy dog walk or full rest — no required extra session"
+      },
+      {
+        "key": "sat-mobility",
+        "title": "Optional Peloton Mobility / Meditation",
+        "type": "Mobility",
+        "duration": "5–10 min",
+        "detail": "Optional Peloton Mobility / Meditation — 5–10 min",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Optional Peloton Mobility / Meditation — 5–10 min"
+      }
+    ],
+    "2026-12-20": [
+      {
+        "key": "long-walk-nov",
+        "title": "Outdoor long walk",
+        "type": "Long",
+        "duration": "65–70 min",
+        "detail": "65–70 min easy walk. Flat or gently rolling route; take breaks as needed. Shorten if sore or tired; no running required.",
+        "minimum": "20–30 min easy walk",
+        "optional": false,
+        "source_checklist": "Outdoor long walk — conversational pace; dog walk may count"
+      },
+      {
+        "key": "sun-stretch",
+        "title": "Optional Peloton Stretch / Mobility",
+        "type": "Mobility",
+        "duration": "5–10 min",
+        "detail": "Optional Peloton Stretch / Mobility — 5–10 min",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Optional Peloton Stretch / Mobility — 5–10 min"
+      }
+    ],
+    "2026-12-21": [
+      {
+        "key": "mon-strength",
+        "title": "Peloton Beginner Full Body / Strength for Runners",
+        "type": "Strength",
+        "duration": "20–25 min",
+        "detail": "Peloton Beginner Full Body / Strength for Runners — 20–25 min planned; 10 min light strength or mobility minimum. Focus on controlled squats or supported step-ups, hinges, calf raises and core. Leave 2–3 comfortable reps in reserve; keep loads steady during progression and recovery weeks.",
+        "minimum": "10 min light strength or mobility",
+        "optional": false,
+        "source_checklist": "Peloton Beginner Full Body / Strength for Runners — 20–25 min planned; 10 min light strength or mobility minimum"
+      },
+      {
+        "key": "mon-stretch",
+        "title": "Peloton Stretch",
+        "type": "Mobility",
+        "duration": "5 min",
+        "detail": "Peloton Stretch — 5 min planned (optional on minimum day)",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Peloton Stretch — 5 min planned (optional on minimum day)"
+      }
+    ],
+    "2026-12-22": [
+      {
+        "key": "steady",
+        "title": "Tread Walk + Run / Walk",
+        "type": "Tread",
+        "duration": "30–35 min",
+        "detail": "1 min easy jog / 2 min walk × 7–8. 5 min easy walking warm-up and 5 min cooldown. Keep jogging conversational; ignore speed and hill prompts. Repeat the prior comfortable ratio or walk if sore or unusually fatigued. Each person may choose their own pace.",
+        "minimum": "10–15 min comfortable Tread walk",
+        "optional": false,
+        "source_checklist": "Tread Walk + Run / Walk — easy intervals with warm-up and cooldown; walking-only is always valid"
+      },
+      {
+        "key": "tue-stretch",
+        "title": "Peloton Stretch",
+        "type": "Mobility",
+        "duration": "5 min",
+        "detail": "Peloton Stretch — 5 min planned (optional on minimum day)",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Peloton Stretch — 5 min planned (optional on minimum day)"
+      }
+    ],
+    "2026-12-23": [
+      {
+        "key": "strength-wed",
+        "title": "Peloton Beginner Strength",
+        "type": "Strength",
+        "duration": "20–25 min",
+        "detail": "Peloton Beginner Strength — 20–25 min planned; 10 min light strength or mobility minimum. Focus on controlled squats or supported step-ups, hinges, calf raises and core. Leave 2–3 comfortable reps in reserve; keep loads steady during progression and recovery weeks.",
+        "minimum": "10 min beginner strength",
+        "optional": false,
+        "source_checklist": "Peloton Beginner Strength — 20–25 min planned; 10 min light strength or mobility minimum"
+      },
+      {
+        "key": "wed-mobility",
+        "title": "Peloton Mobility / Stretch",
+        "type": "Mobility",
+        "duration": "5 min",
+        "detail": "Peloton Mobility / Stretch — 5 min planned (optional on minimum day)",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Peloton Mobility / Stretch — 5 min planned (optional on minimum day)"
+      }
+    ],
+    "2026-12-24": [
+      {
+        "key": "intervals",
+        "title": "Tread Walk + Run / Walk",
+        "type": "Tread",
+        "duration": "30–35 min",
+        "detail": "1 min easy jog / 2 min walk × 7–8, or walk only. 5 min easy walking warm-up and 5 min cooldown. Keep jogging conversational; ignore speed and hill prompts. Repeat the prior comfortable ratio or walk if sore or unusually fatigued. Each person may choose their own pace. Holiday flexibility: shorten, walk or rest as needed.",
+        "minimum": "10–15 min comfortable walk",
+        "optional": false,
+        "source_checklist": "Tread Walk + Run / Walk — easy intervals with warm-up and cooldown; walking-only is always valid"
+      },
+      {
+        "key": "thu-stretch",
+        "title": "Peloton Stretch",
+        "type": "Mobility",
+        "duration": "5 min",
+        "detail": "Peloton Stretch — 5 min planned (optional on minimum day)",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Peloton Stretch — 5 min planned (optional on minimum day)"
+      }
+    ],
+    "2026-12-25": [
+      {
+        "key": "bike",
+        "title": "Optional Peloton Bike Low Impact",
+        "type": "Bike",
+        "duration": "15–20 min",
+        "detail": "Optional Peloton Bike Low Impact — 15–20 min easy (full rest / dog walk is fine)",
+        "minimum": "Dog walk or full rest",
+        "optional": true,
+        "source_checklist": "Optional Peloton Bike Low Impact — 15–20 min easy (full rest / dog walk is fine)"
+      },
+      {
+        "key": "fri-stretch",
+        "title": "Optional Peloton Stretch / Meditation",
+        "type": "Mobility",
+        "duration": "5 min",
+        "detail": "Optional Peloton Stretch / Meditation — 5 min",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Optional Peloton Stretch / Meditation — 5 min"
+      }
+    ],
+    "2026-12-26": [
+      {
+        "key": "sat-recovery",
+        "title": "Recovery: easy dog walk or full rest",
+        "type": "Recovery",
+        "duration": "As needed",
+        "detail": "Recovery: easy dog walk or full rest — no required extra session",
+        "minimum": "Rest",
+        "optional": true,
+        "source_checklist": "Recovery: easy dog walk or full rest — no required extra session"
+      },
+      {
+        "key": "sat-mobility",
+        "title": "Optional Peloton Mobility / Meditation",
+        "type": "Mobility",
+        "duration": "5–10 min",
+        "detail": "Optional Peloton Mobility / Meditation — 5–10 min",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Optional Peloton Mobility / Meditation — 5–10 min"
+      }
+    ],
+    "2026-12-27": [
+      {
+        "key": "long-walk-nov",
+        "title": "Outdoor long walk",
+        "type": "Long",
+        "duration": "50–55 min",
+        "detail": "50–55 min easy walk. Flat or gently rolling route; take breaks as needed. Shorten if sore or tired; no running required.",
+        "minimum": "20–30 min easy walk",
+        "optional": false,
+        "source_checklist": "Outdoor long walk — conversational pace; dog walk may count"
+      },
+      {
+        "key": "sun-stretch",
+        "title": "Optional Peloton Stretch / Mobility",
+        "type": "Mobility",
+        "duration": "5–10 min",
+        "detail": "Optional Peloton Stretch / Mobility — 5–10 min",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Optional Peloton Stretch / Mobility — 5–10 min"
+      }
+    ],
+    "2026-12-28": [
+      {
+        "key": "mon-strength",
+        "title": "Peloton Beginner Full Body / Strength for Runners",
+        "type": "Strength",
+        "duration": "20–25 min",
+        "detail": "Peloton Beginner Full Body / Strength for Runners — 20–25 min planned; 10 min light strength or mobility minimum. Focus on controlled squats or supported step-ups, hinges, calf raises and core. Leave 2–3 comfortable reps in reserve; keep loads steady during progression and recovery weeks.",
+        "minimum": "10 min light strength or mobility",
+        "optional": false,
+        "source_checklist": "Peloton Beginner Full Body / Strength for Runners — 20–25 min planned; 10 min light strength or mobility minimum"
+      },
+      {
+        "key": "mon-stretch",
+        "title": "Peloton Stretch",
+        "type": "Mobility",
+        "duration": "5 min",
+        "detail": "Peloton Stretch — 5 min planned (optional on minimum day)",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Peloton Stretch — 5 min planned (optional on minimum day)"
+      }
+    ],
+    "2026-12-29": [
+      {
+        "key": "steady",
+        "title": "Tread Walk + Run / Walk",
+        "type": "Tread",
+        "duration": "34 min",
+        "detail": "90 sec easy jog / 90 sec walk × 8, if recovered. 5 min easy walking warm-up and 5 min cooldown. Keep jogging conversational; ignore speed and hill prompts. Repeat the prior comfortable ratio or walk if sore or unusually fatigued. Each person may choose their own pace.",
+        "minimum": "10–15 min comfortable Tread walk",
+        "optional": false,
+        "source_checklist": "Tread Walk + Run / Walk — easy intervals with warm-up and cooldown; walking-only is always valid"
+      },
+      {
+        "key": "tue-stretch",
+        "title": "Peloton Stretch",
+        "type": "Mobility",
+        "duration": "5 min",
+        "detail": "Peloton Stretch — 5 min planned (optional on minimum day)",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Peloton Stretch — 5 min planned (optional on minimum day)"
+      }
+    ],
+    "2026-12-30": [
+      {
+        "key": "strength-wed",
+        "title": "Peloton Beginner Strength",
+        "type": "Strength",
+        "duration": "20–25 min",
+        "detail": "Peloton Beginner Strength — 20–25 min planned; 10 min light strength or mobility minimum. Focus on controlled squats or supported step-ups, hinges, calf raises and core. Leave 2–3 comfortable reps in reserve; keep loads steady during progression and recovery weeks.",
+        "minimum": "10 min beginner strength",
+        "optional": false,
+        "source_checklist": "Peloton Beginner Strength — 20–25 min planned; 10 min light strength or mobility minimum"
+      },
+      {
+        "key": "wed-mobility",
+        "title": "Peloton Mobility / Stretch",
+        "type": "Mobility",
+        "duration": "5 min",
+        "detail": "Peloton Mobility / Stretch — 5 min planned (optional on minimum day)",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Peloton Mobility / Stretch — 5 min planned (optional on minimum day)"
+      }
+    ],
+    "2026-12-31": [
+      {
+        "key": "intervals",
+        "title": "Tread Walk + Run / Walk",
+        "type": "Tread",
+        "duration": "34 min",
+        "detail": "90 sec easy jog / 90 sec walk × 8, if recovered. 5 min easy walking warm-up and 5 min cooldown. Keep jogging conversational; ignore speed and hill prompts. Repeat the prior comfortable ratio or walk if sore or unusually fatigued. Each person may choose their own pace.",
+        "minimum": "10–15 min comfortable walk",
+        "optional": false,
+        "source_checklist": "Tread Walk + Run / Walk — easy intervals with warm-up and cooldown; walking-only is always valid"
+      },
+      {
+        "key": "thu-stretch",
+        "title": "Peloton Stretch",
+        "type": "Mobility",
+        "duration": "5 min",
+        "detail": "Peloton Stretch — 5 min planned (optional on minimum day)",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Peloton Stretch — 5 min planned (optional on minimum day)"
+      }
+    ],
+    "2027-01-01": [
+      {
+        "key": "bike",
+        "title": "Optional Peloton Bike Low Impact",
+        "type": "Bike",
+        "duration": "15–20 min",
+        "detail": "Optional Peloton Bike Low Impact — 15–20 min easy (full rest / dog walk is fine)",
+        "minimum": "Dog walk or full rest",
+        "optional": true,
+        "source_checklist": "Optional Peloton Bike Low Impact — 15–20 min easy (full rest / dog walk is fine)"
+      },
+      {
+        "key": "fri-stretch",
+        "title": "Optional Peloton Stretch / Meditation",
+        "type": "Mobility",
+        "duration": "5 min",
+        "detail": "Optional Peloton Stretch / Meditation — 5 min",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Optional Peloton Stretch / Meditation — 5 min"
+      }
+    ],
+    "2027-01-02": [
+      {
+        "key": "sat-recovery",
+        "title": "Recovery: easy dog walk or full rest",
+        "type": "Recovery",
+        "duration": "As needed",
+        "detail": "Recovery: easy dog walk or full rest — no required extra session",
+        "minimum": "Rest",
+        "optional": true,
+        "source_checklist": "Recovery: easy dog walk or full rest — no required extra session"
+      },
+      {
+        "key": "sat-mobility",
+        "title": "Optional Peloton Mobility / Meditation",
+        "type": "Mobility",
+        "duration": "5–10 min",
+        "detail": "Optional Peloton Mobility / Meditation — 5–10 min",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Optional Peloton Mobility / Meditation — 5–10 min"
+      }
+    ],
+    "2027-01-03": [
+      {
+        "key": "long-walk-nov",
+        "title": "Outdoor long walk",
+        "type": "Long",
+        "duration": "65–70 min",
+        "detail": "65–70 min easy walk. Flat or gently rolling route; take breaks as needed. Shorten if sore or tired; no running required.",
+        "minimum": "20–30 min easy walk",
+        "optional": false,
+        "source_checklist": "Outdoor long walk — conversational pace; dog walk may count"
+      },
+      {
+        "key": "sun-stretch",
+        "title": "Optional Peloton Stretch / Mobility",
+        "type": "Mobility",
+        "duration": "5–10 min",
+        "detail": "Optional Peloton Stretch / Mobility — 5–10 min",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Optional Peloton Stretch / Mobility — 5–10 min"
+      }
+    ],
+    "2027-01-04": [
+      {
+        "key": "mon-strength",
+        "title": "Peloton Beginner Full Body / Strength for Runners",
+        "type": "Strength",
+        "duration": "20–25 min",
+        "detail": "Peloton Beginner Full Body / Strength for Runners — 20–25 min planned; 10 min light strength or mobility minimum. Focus on controlled squats or supported step-ups, hinges, calf raises and core. Leave 2–3 comfortable reps in reserve; keep loads steady during progression and recovery weeks.",
+        "minimum": "10 min light strength or mobility",
+        "optional": false,
+        "source_checklist": "Peloton Beginner Full Body / Strength for Runners — 20–25 min planned; 10 min light strength or mobility minimum"
+      },
+      {
+        "key": "mon-stretch",
+        "title": "Peloton Stretch",
+        "type": "Mobility",
+        "duration": "5 min",
+        "detail": "Peloton Stretch — 5 min planned (optional on minimum day)",
+        "minimum": "Optional",
+        "optional": true,
+        "source_checklist": "Peloton Stretch — 5 min planned (optional on minimum day)"
+      }
     ]
   },
-  "notice": "Published workout schedule only. Future unplanned dates are not rest days. The daily Obsidian record and individual recovery guidance take priority."
+  "notice": "Published workout schedule only. Future unplanned dates are not rest days. Individual recovery and easier options take priority.",
+  "source_history": [
+    {
+      "file": "Health Journey/Plan.md",
+      "source_sha256": "da33bcba446a2a10e75c43adf32c4b1088ac9f796a01edcb4245bc006507c0a9",
+      "source_snapshot": "2026-11-01",
+      "status": "reviewed Obsidian export; not a live connection"
+    }
+  ]
 }
