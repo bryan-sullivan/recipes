@@ -40,7 +40,7 @@ a{color:inherit}button,input{font:inherit}button{cursor:pointer}button:focus-vis
 <section class="hero"><div class="heroinner"><div><span class="eyebrow light">A little progress, every day</span><h1>Two people.<br><span class="herostrong">Two big adventures.</span><br>One shared plan.</h1><p>From the Shamrock finish line to the mountains of Iceland. See the workout, do what fits, and check it off together.</p><span class="pill">🏃 + 🥾 &nbsp; Run • Hike • Strength • Recover</span></div><div class="countdowns"><div class="goal-mini"><div class="rowline"><span class="eyebrow light">Shamrock Half Marathon</span><span>🏃</span></div><strong id="race-count">—</strong><small>March 21, 2027 · Virginia Beach</small></div><div class="goal-mini"><div class="rowline"><span class="eyebrow light">Iceland · Laugavegur</span><span>⛰️</span></div><strong id="hike-count">—</strong><small>Summer 2027 · dates to confirm</small></div></div></div></section>
 <main class="shell">
 <div id="sync-status" class="status" role="status"><span><i class="dot" aria-hidden="true"></i><strong id="sync-text">Checking household connection…</strong></span><button id="connect-btn" type="button">Connect household</button></div>
-<div class="advisory" id="plan-status" role="status"><strong>Loading Health Journey training plan…</strong> November workouts come from the published Plan.md snapshot; later months remain planning placeholders.</div>
+<div class="advisory" id="plan-status" role="status"><strong>Loading Health Journey training plan…</strong> Workouts are managed directly here; future unpublished dates remain planning placeholders.</div>
 <section id="progress" class="section"><div class="section-top"><div><h2>At a glance</h2><p>Completed planned sessions through today · not a fitness score</p></div><span id="phase-label" class="pill">Training</span></div><div class="statgrid">
 <div class="card stat"><div class="kicker">This week's sessions</div><div class="value" id="week-target">—</div><div class="sub" id="week-sub">Planned for each person</div><div class="progress"><div id="week-bar" style="width:0"></div></div></div>
 <div class="card stat"><div class="kicker">Together · completed</div><div class="value" id="team-value">0%</div><div class="sub" id="team-sub">0 of 0 eligible checkoffs</div><div class="progress"><div id="team-bar" style="width:0"></div></div></div>
@@ -78,18 +78,18 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 const session=(key,title,type,duration,detail,minimum)=>({key,title,type,duration,detail,minimum});
 const state={date:today(),week:tueStart(today()),month:today().slice(0,7)+"-01",selected:today(),completed:new Set(),local:new Set(),db:null,user:null,household:null,channel:null,busy:new Set(),syncing:false,officialDays:null,plan:null};
 try{const saved=JSON.parse(localStorage.getItem(localKey)||"[]");state.local=new Set(Array.isArray(saved)?saved:[]);state.completed=new Set(state.local)}catch{}
-function phase(date){if(date>RACE)return"Iceland hiking build";if(date>= "2027-03-08")return"Race taper";if(date>="2027-01-01")return"Half marathon build";return"Base & consistency"}
+function phase(date){if(date>RACE)return"Iceland hiking build";if(date>= "2027-03-08")return"Race taper";if(date>="2027-01-01")return"Half marathon build";if(date>="2026-12-01")return"Progressive build";return"Base & consistency"}
 async function loadOfficialPlan(){
  try{
-  const response=await fetch("plan.json?v=20261104-2",{cache:"no-store"});
+  const response=await fetch("plan.json?v=20261129-1",{cache:"no-store"});
   if(!response.ok)throw Error("HTTP "+response.status);
   const plan=await response.json();
-  if(plan.schema_version!==2||plan.program!=="Our Adventure — Health Journey"||!plan.days||typeof plan.days!=="object"||!Object.keys(plan.days).length||!plan.source?.source_sha256)throw Error("Unexpected training plan format");
+  if(plan.schema_version!==2||plan.program!=="Our Adventure — Health Journey"||!plan.days||typeof plan.days!=="object"||!Object.keys(plan.days).length||!(plan.source?.source_sha256||plan.source?.status==="website-managed schedule"))throw Error("Unexpected training plan format");
   if(Object.values(plan.days).some(sessions=>!Array.isArray(sessions)||sessions.some(s=>!s.key||!s.title||typeof s.optional!=="boolean")))throw Error("Incomplete training sessions");
   state.plan=plan;
   state.officialDays=plan.days;
   const dates=Object.keys(plan.days).sort();
-  $("plan-status").textContent="Health Journey Plan.md snapshot ("+esc(plan.source.source_snapshot||"source date unavailable")+") published for "+shortDate(dates[0])+" – "+shortDate(dates[dates.length-1])+". This is not a live Obsidian connection; other dates are pending. Individual recovery modifications in Obsidian take priority.";
+  $("plan-status").textContent="Training plan published for "+shortDate(dates[0])+" – "+shortDate(dates[dates.length-1])+". Future dates are pending. Choose the easier option or rest when recovery requires it.";
  }catch(error){
   $("plan-status").textContent="Training schedule unavailable ("+(error.message||"network error")+"). No substitute workouts are generated; refresh to retry.";
  }
@@ -202,7 +202,7 @@ function weeklyCheckinSummary(){
   lines.push("");
  }
  lines.push("Please review actual workouts, fatigue/pain, sleep/recovery and WW adherence separately for each person; these are not supplied by this website summary.");
- lines.push("Use the current approved Obsidian Plan.md for future prescriptions; do not infer missing checkoffs as missed workouts.");
+ lines.push("Use the current published website schedule for future prescriptions; do not infer missing checkoffs as missed workouts.");
  return lines.join("\n");
 }
 
