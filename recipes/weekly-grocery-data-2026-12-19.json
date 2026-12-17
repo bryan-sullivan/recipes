@@ -1,0 +1,1222 @@
+{
+  "week_start": "2026-12-19",
+  "title": "Wegmans Christmas Week Grocery List — December 19–25, 2026",
+  "items": [
+    {
+      "category": "Produce",
+      "name": "Apple",
+      "quantity": "1 (½ needed for curry)",
+      "sort_order": 1,
+      "source": "weekly-plan",
+      "seed_key": "Produce:apple"
+    },
+    {
+      "category": "Produce",
+      "name": "Avocados",
+      "quantity": "3",
+      "sort_order": 2,
+      "source": "weekly-plan",
+      "seed_key": "Produce:avocados"
+    },
+    {
+      "category": "Produce",
+      "name": "Carrots",
+      "quantity": "¾ lb regular (buy 1-lb bag)",
+      "sort_order": 3,
+      "source": "weekly-plan",
+      "seed_key": "Produce:carrots"
+    },
+    {
+      "category": "Produce",
+      "name": "Cherry tomatoes",
+      "quantity": "1 pint",
+      "sort_order": 4,
+      "source": "weekly-plan",
+      "seed_key": "Produce:cherry tomatoes"
+    },
+    {
+      "category": "Produce",
+      "name": "Cilantro",
+      "quantity": "1 bunch (½ needed)",
+      "sort_order": 5,
+      "source": "weekly-plan",
+      "seed_key": "Produce:cilantro"
+    },
+    {
+      "category": "Produce",
+      "name": "Corn kernels",
+      "quantity": "1 lb",
+      "sort_order": 6,
+      "source": "weekly-plan",
+      "seed_key": "Produce:corn kernels"
+    },
+    {
+      "category": "Produce",
+      "name": "Cucumber",
+      "quantity": "3",
+      "sort_order": 7,
+      "source": "weekly-plan",
+      "seed_key": "Produce:cucumber"
+    },
+    {
+      "category": "Produce",
+      "name": "Flat-leaf parsley",
+      "quantity": "1 bunch",
+      "sort_order": 8,
+      "source": "weekly-plan",
+      "seed_key": "Produce:flat-leaf parsley"
+    },
+    {
+      "category": "Produce",
+      "name": "Fresh basil",
+      "quantity": "1 bunch",
+      "sort_order": 9,
+      "source": "weekly-plan",
+      "seed_key": "Produce:fresh basil"
+    },
+    {
+      "category": "Produce",
+      "name": "Fresh ginger",
+      "quantity": "1 small piece (1 tbsp grated)",
+      "sort_order": 10,
+      "source": "weekly-plan",
+      "seed_key": "Produce:fresh ginger"
+    },
+    {
+      "category": "Produce",
+      "name": "Fresh pineapple",
+      "quantity": "1",
+      "sort_order": 11,
+      "source": "weekly-plan",
+      "seed_key": "Produce:fresh pineapple"
+    },
+    {
+      "category": "Produce",
+      "name": "Fresh rosemary",
+      "quantity": "3 sprigs (1 package)",
+      "sort_order": 12,
+      "source": "weekly-plan",
+      "seed_key": "Produce:fresh rosemary"
+    },
+    {
+      "category": "Produce",
+      "name": "Fresh thyme",
+      "quantity": "10 sprigs plus 2 tsp leaves (1–2 packages)",
+      "sort_order": 13,
+      "source": "weekly-plan",
+      "seed_key": "Produce:fresh thyme"
+    },
+    {
+      "category": "Produce",
+      "name": "Garlic",
+      "quantity": "28 cloves plus 1 whole bulb (buy 4–5 bulbs)",
+      "sort_order": 14,
+      "source": "weekly-plan",
+      "seed_key": "Produce:garlic"
+    },
+    {
+      "category": "Produce",
+      "name": "Green beans",
+      "quantity": "1.5 lb",
+      "sort_order": 15,
+      "source": "weekly-plan",
+      "seed_key": "Produce:green beans"
+    },
+    {
+      "category": "Produce",
+      "name": "Jalapeño",
+      "quantity": "1",
+      "sort_order": 16,
+      "source": "weekly-plan",
+      "seed_key": "Produce:jalapeño"
+    },
+    {
+      "category": "Produce",
+      "name": "Lemon",
+      "quantity": "3",
+      "sort_order": 17,
+      "source": "weekly-plan",
+      "seed_key": "Produce:lemon"
+    },
+    {
+      "category": "Produce",
+      "name": "Limes",
+      "quantity": "4",
+      "sort_order": 18,
+      "source": "weekly-plan",
+      "seed_key": "Produce:limes"
+    },
+    {
+      "category": "Produce",
+      "name": "Orange",
+      "quantity": "1",
+      "sort_order": 19,
+      "source": "weekly-plan",
+      "seed_key": "Produce:orange"
+    },
+    {
+      "category": "Produce",
+      "name": "Potatoes (pierogi filling)",
+      "quantity": "5 lb (family recipe)",
+      "sort_order": 20,
+      "source": "weekly-plan",
+      "seed_key": "Produce:potatoes (pierogi filling)"
+    },
+    {
+      "category": "Produce",
+      "name": "Rainbow carrots",
+      "quantity": "2 lb",
+      "sort_order": 21,
+      "source": "weekly-plan",
+      "seed_key": "Produce:rainbow carrots"
+    },
+    {
+      "category": "Produce",
+      "name": "Red onion",
+      "quantity": "1",
+      "sort_order": 22,
+      "source": "weekly-plan",
+      "seed_key": "Produce:red onion"
+    },
+    {
+      "category": "Produce",
+      "name": "Roma tomatoes",
+      "quantity": "3",
+      "sort_order": 23,
+      "source": "weekly-plan",
+      "seed_key": "Produce:roma tomatoes"
+    },
+    {
+      "category": "Produce",
+      "name": "Romaine lettuce",
+      "quantity": "1 head",
+      "sort_order": 24,
+      "source": "weekly-plan",
+      "seed_key": "Produce:romaine lettuce"
+    },
+    {
+      "category": "Produce",
+      "name": "Russet potatoes",
+      "quantity": "2½ lb (gratin; if using russets for pierogi, combined 7½ lb)",
+      "sort_order": 25,
+      "source": "weekly-plan",
+      "seed_key": "Produce:russet potatoes"
+    },
+    {
+      "category": "Produce",
+      "name": "Shallots",
+      "quantity": "3",
+      "sort_order": 26,
+      "source": "weekly-plan",
+      "seed_key": "Produce:shallots"
+    },
+    {
+      "category": "Produce",
+      "name": "Vanilla bean",
+      "quantity": "1 whole bean (crème brûlée)",
+      "sort_order": 27,
+      "source": "weekly-plan",
+      "seed_key": "Produce:vanilla bean"
+    },
+    {
+      "category": "Produce",
+      "name": "Yellow onions",
+      "quantity": "4",
+      "sort_order": 28,
+      "source": "weekly-plan",
+      "seed_key": "Produce:yellow onions"
+    },
+    {
+      "category": "Produce",
+      "name": "Yukon Gold potatoes",
+      "quantity": "1 lb",
+      "sort_order": 29,
+      "source": "weekly-plan",
+      "seed_key": "Produce:yukon gold potatoes"
+    },
+    {
+      "category": "Meat",
+      "name": "80/20 ground beef",
+      "quantity": "2¼ lb (1½ lb tacos + ¾ lb meatballs; buy 2½ lb)",
+      "sort_order": 30,
+      "source": "weekly-plan",
+      "seed_key": "Meat:80/20 ground beef"
+    },
+    {
+      "category": "Meat",
+      "name": "Boneless skinless chicken breast",
+      "quantity": "1.5 lb",
+      "sort_order": 31,
+      "source": "weekly-plan",
+      "seed_key": "Meat:boneless skinless chicken breast"
+    },
+    {
+      "category": "Meat",
+      "name": "Ground pork",
+      "quantity": "¾ lb (buy 1 lb)",
+      "sort_order": 32,
+      "source": "weekly-plan",
+      "seed_key": "Meat:ground pork"
+    },
+    {
+      "category": "Meat",
+      "name": "Italian sausage",
+      "quantity": "¾ lb (buy 1 lb)",
+      "sort_order": 33,
+      "source": "weekly-plan",
+      "seed_key": "Meat:italian sausage"
+    },
+    {
+      "category": "Meat",
+      "name": "Pepperoni",
+      "quantity": "6 oz",
+      "sort_order": 34,
+      "source": "weekly-plan",
+      "seed_key": "Meat:pepperoni"
+    },
+    {
+      "category": "Dairy",
+      "name": "Brie wheel",
+      "quantity": "8 oz",
+      "sort_order": 35,
+      "source": "weekly-plan",
+      "seed_key": "Dairy:brie wheel"
+    },
+    {
+      "category": "Dairy",
+      "name": "Buttermilk",
+      "quantity": "2 cups (1 pint; family cornbread only)",
+      "sort_order": 36,
+      "source": "weekly-plan",
+      "seed_key": "Dairy:buttermilk"
+    },
+    {
+      "category": "Dairy",
+      "name": "Cotija",
+      "quantity": "3 oz",
+      "sort_order": 37,
+      "source": "weekly-plan",
+      "seed_key": "Dairy:cotija"
+    },
+    {
+      "category": "Dairy",
+      "name": "Cream cheese",
+      "quantity": "8 oz (optional tea ring frosting)",
+      "sort_order": 38,
+      "source": "weekly-plan",
+      "seed_key": "Dairy:cream cheese"
+    },
+    {
+      "category": "Dairy",
+      "name": "Crème fraîche",
+      "quantity": "12 oz (cake; buy 2 × 8-oz tubs if needed)",
+      "sort_order": 39,
+      "source": "weekly-plan",
+      "seed_key": "Dairy:crème fraîche"
+    },
+    {
+      "category": "Dairy",
+      "name": "Gruyère",
+      "quantity": "16 oz (10 oz gratin + 6 oz mac & cheese)",
+      "sort_order": 40,
+      "source": "weekly-plan",
+      "seed_key": "Dairy:gruyère"
+    },
+    {
+      "category": "Dairy",
+      "name": "Heavy cream",
+      "quantity": "9 cups (72 fl oz; buy 2 quarts + 1 pint)",
+      "sort_order": 41,
+      "source": "weekly-plan",
+      "seed_key": "Dairy:heavy cream"
+    },
+    {
+      "category": "Dairy",
+      "name": "Large eggs",
+      "quantity": "36 regular eggs (3 dozen; optional extra for breakfast)",
+      "sort_order": 42,
+      "source": "weekly-plan",
+      "seed_key": "Dairy:large eggs"
+    },
+    {
+      "category": "Dairy",
+      "name": "Monterey Jack",
+      "quantity": "20 oz (8 oz tacos + 8 oz pizza + 4 oz mac)",
+      "sort_order": 43,
+      "source": "weekly-plan",
+      "seed_key": "Dairy:monterey jack"
+    },
+    {
+      "category": "Dairy",
+      "name": "Parmesan",
+      "quantity": "7 oz (buy 8-oz wedge)",
+      "sort_order": 44,
+      "source": "weekly-plan",
+      "seed_key": "Dairy:parmesan"
+    },
+    {
+      "category": "Dairy",
+      "name": "Pasteurized large eggs",
+      "quantity": "10 in-shell pasteurized eggs (cake mousse; buy 1 dozen; do not use unpasteurized raw whites)",
+      "sort_order": 45,
+      "source": "weekly-plan",
+      "seed_key": "Dairy:pasteurized large eggs"
+    },
+    {
+      "category": "Dairy",
+      "name": "Salted butter",
+      "quantity": "8 oz (2 sticks, shortbread)",
+      "sort_order": 46,
+      "source": "weekly-plan",
+      "seed_key": "Dairy:salted butter"
+    },
+    {
+      "category": "Dairy",
+      "name": "Sharp cheddar",
+      "quantity": "10 oz",
+      "sort_order": 47,
+      "source": "weekly-plan",
+      "seed_key": "Dairy:sharp cheddar"
+    },
+    {
+      "category": "Dairy",
+      "name": "Sour cream",
+      "quantity": "16 oz + 1¼ cups (approx. 26 oz; buy 2 × 16-oz tubs)",
+      "sort_order": 48,
+      "source": "weekly-plan",
+      "seed_key": "Dairy:sour cream"
+    },
+    {
+      "category": "Dairy",
+      "name": "Unsalted butter",
+      "quantity": "75.24 oz (4.70 lb; buy 5 × 1-lb boxes)",
+      "sort_order": 49,
+      "source": "weekly-plan",
+      "seed_key": "Dairy:unsalted butter"
+    },
+    {
+      "category": "Dairy",
+      "name": "Velveeta cheese",
+      "quantity": "1 lb",
+      "sort_order": 50,
+      "source": "weekly-plan",
+      "seed_key": "Dairy:velveeta cheese"
+    },
+    {
+      "category": "Dairy",
+      "name": "Whole milk",
+      "quantity": "14¼ cups (114 fl oz; buy 1 gallon; extra for drinks)",
+      "sort_order": 51,
+      "source": "weekly-plan",
+      "seed_key": "Dairy:whole milk"
+    },
+    {
+      "category": "Dairy",
+      "name": "Wisconsin brick cheese or low-moisture mozzarella",
+      "quantity": "16 oz",
+      "sort_order": 52,
+      "source": "weekly-plan",
+      "seed_key": "Dairy:wisconsin brick cheese or low-moisture mozzarella"
+    },
+    {
+      "category": "Canned and jarred",
+      "name": "Beef stock",
+      "quantity": "4 cups (1 quart; low sodium)",
+      "sort_order": 53,
+      "source": "weekly-plan",
+      "seed_key": "Canned and jarred:beef stock"
+    },
+    {
+      "category": "Canned and jarred",
+      "name": "Chicken stock",
+      "quantity": "4 cups (1 quart)",
+      "sort_order": 54,
+      "source": "weekly-plan",
+      "seed_key": "Canned and jarred:chicken stock"
+    },
+    {
+      "category": "Canned and jarred",
+      "name": "Crushed tomatoes (28-oz cans)",
+      "quantity": "3 × 28-oz cans",
+      "sort_order": 55,
+      "source": "weekly-plan",
+      "seed_key": "Canned and jarred:crushed tomatoes (28-oz cans)"
+    },
+    {
+      "category": "Canned and jarred",
+      "name": "Frozen lemonade concentrate",
+      "quantity": "1 can (confirm family preferred size)",
+      "sort_order": 56,
+      "source": "weekly-plan",
+      "seed_key": "Canned and jarred:frozen lemonade concentrate"
+    },
+    {
+      "category": "Canned and jarred",
+      "name": "Japanese curry roux",
+      "quantity": "1 box (7–8 oz, mild)",
+      "sort_order": 57,
+      "source": "weekly-plan",
+      "seed_key": "Canned and jarred:japanese curry roux"
+    },
+    {
+      "category": "Canned and jarred",
+      "name": "Maraschino cherries",
+      "quantity": "1 jar",
+      "sort_order": 58,
+      "source": "weekly-plan",
+      "seed_key": "Canned and jarred:maraschino cherries"
+    },
+    {
+      "category": "Canned and jarred",
+      "name": "Pepperoncini",
+      "quantity": "0.25 cup",
+      "sort_order": 59,
+      "source": "weekly-plan",
+      "seed_key": "Canned and jarred:pepperoncini"
+    },
+    {
+      "category": "Canned and jarred",
+      "name": "Sweetened condensed milk",
+      "quantity": "1 × 14-oz can",
+      "sort_order": 60,
+      "source": "weekly-plan",
+      "seed_key": "Canned and jarred:sweetened condensed milk"
+    },
+    {
+      "category": "Canned and jarred",
+      "name": "Tomato paste",
+      "quantity": "3 tbsp (1 small can or tube)",
+      "sort_order": 61,
+      "source": "weekly-plan",
+      "seed_key": "Canned and jarred:tomato paste"
+    },
+    {
+      "category": "Canned and jarred",
+      "name": "Whole berry cranberry sauce",
+      "quantity": "0.5 cup",
+      "sort_order": 62,
+      "source": "weekly-plan",
+      "seed_key": "Canned and jarred:whole berry cranberry sauce"
+    },
+    {
+      "category": "Bread, pasta and rice",
+      "name": "All-purpose flour",
+      "quantity": "3,395 g maximum (7.49 lb; buy two 5-lb bags; includes up to 850 g for beignets; Gold Medal/Pillsbury unbleached)",
+      "sort_order": 63,
+      "source": "weekly-plan",
+      "seed_key": "Bread, pasta and rice:all-purpose flour"
+    },
+    {
+      "category": "Bread, pasta and rice",
+      "name": "Bread flour",
+      "quantity": "1,167 g (2.57 lb; one 5-lb bag)",
+      "sort_order": 64,
+      "source": "weekly-plan",
+      "seed_key": "Bread, pasta and rice:bread flour"
+    },
+    {
+      "category": "Bread, pasta and rice",
+      "name": "Elbow macaroni",
+      "quantity": "1 lb",
+      "sort_order": 65,
+      "source": "weekly-plan",
+      "seed_key": "Bread, pasta and rice:elbow macaroni"
+    },
+    {
+      "category": "Bread, pasta and rice",
+      "name": "Hawaiian sweet rolls",
+      "quantity": "12 (1 package; optional second for leftovers)",
+      "sort_order": 66,
+      "source": "weekly-plan",
+      "seed_key": "Bread, pasta and rice:hawaiian sweet rolls"
+    },
+    {
+      "category": "Bread, pasta and rice",
+      "name": "Italian bread loaf",
+      "quantity": "1",
+      "sort_order": 67,
+      "source": "weekly-plan",
+      "seed_key": "Bread, pasta and rice:italian bread loaf"
+    },
+    {
+      "category": "Bread, pasta and rice",
+      "name": "Jasmine rice",
+      "quantity": "1½ cups dry",
+      "sort_order": 68,
+      "source": "weekly-plan",
+      "seed_key": "Bread, pasta and rice:jasmine rice"
+    },
+    {
+      "category": "Bread, pasta and rice",
+      "name": "Large flour burrito tortillas",
+      "quantity": "4 full-size (buy 1 package)",
+      "sort_order": 69,
+      "source": "weekly-plan",
+      "seed_key": "Bread, pasta and rice:large flour burrito tortillas"
+    },
+    {
+      "category": "Bread, pasta and rice",
+      "name": "Panko breadcrumbs",
+      "quantity": "3 cup",
+      "sort_order": 70,
+      "source": "weekly-plan",
+      "seed_key": "Bread, pasta and rice:panko breadcrumbs"
+    },
+    {
+      "category": "Bread, pasta and rice",
+      "name": "Plain breadcrumbs",
+      "quantity": "0.75 cup",
+      "sort_order": 71,
+      "source": "weekly-plan",
+      "seed_key": "Bread, pasta and rice:plain breadcrumbs"
+    },
+    {
+      "category": "Bread, pasta and rice",
+      "name": "Spaghetti",
+      "quantity": "16 oz",
+      "sort_order": 72,
+      "source": "weekly-plan",
+      "seed_key": "Bread, pasta and rice:spaghetti"
+    },
+    {
+      "category": "Bread, pasta and rice",
+      "name": "Tortilla chips",
+      "quantity": "1 bag",
+      "sort_order": 73,
+      "source": "weekly-plan",
+      "seed_key": "Bread, pasta and rice:tortilla chips"
+    },
+    {
+      "category": "Sauces and condiments",
+      "name": "Apple cider vinegar",
+      "quantity": "1 cup",
+      "sort_order": 74,
+      "source": "weekly-plan",
+      "seed_key": "Sauces and condiments:apple cider vinegar"
+    },
+    {
+      "category": "Sauces and condiments",
+      "name": "Hot sauce",
+      "quantity": "1 tsp",
+      "sort_order": 75,
+      "source": "weekly-plan",
+      "seed_key": "Sauces and condiments:hot sauce"
+    },
+    {
+      "category": "Sauces and condiments",
+      "name": "Mayonnaise",
+      "quantity": "2 tbsp",
+      "sort_order": 76,
+      "source": "weekly-plan",
+      "seed_key": "Sauces and condiments:mayonnaise"
+    },
+    {
+      "category": "Sauces and condiments",
+      "name": "Prepared horseradish",
+      "quantity": "2 tbsp",
+      "sort_order": 77,
+      "source": "weekly-plan",
+      "seed_key": "Sauces and condiments:prepared horseradish"
+    },
+    {
+      "category": "Sauces and condiments",
+      "name": "Pure maple syrup",
+      "quantity": "4 tbsp",
+      "sort_order": 78,
+      "source": "weekly-plan",
+      "seed_key": "Sauces and condiments:pure maple syrup"
+    },
+    {
+      "category": "Sauces and condiments",
+      "name": "Red wine vinegar",
+      "quantity": "2 tbsp",
+      "sort_order": 79,
+      "source": "weekly-plan",
+      "seed_key": "Sauces and condiments:red wine vinegar"
+    },
+    {
+      "category": "Sauces and condiments",
+      "name": "Rice vinegar",
+      "quantity": "2 tbsp",
+      "sort_order": 80,
+      "source": "weekly-plan",
+      "seed_key": "Sauces and condiments:rice vinegar"
+    },
+    {
+      "category": "Sauces and condiments",
+      "name": "Smoky barbecue sauce",
+      "quantity": "1 bottle",
+      "sort_order": 81,
+      "source": "weekly-plan",
+      "seed_key": "Sauces and condiments:smoky barbecue sauce"
+    },
+    {
+      "category": "Sauces and condiments",
+      "name": "Soy sauce",
+      "quantity": "1 tbsp",
+      "sort_order": 82,
+      "source": "weekly-plan",
+      "seed_key": "Sauces and condiments:soy sauce"
+    },
+    {
+      "category": "Sauces and condiments",
+      "name": "Toasted sesame oil",
+      "quantity": "1 tsp",
+      "sort_order": 83,
+      "source": "weekly-plan",
+      "seed_key": "Sauces and condiments:toasted sesame oil"
+    },
+    {
+      "category": "Sauces and condiments",
+      "name": "Worcestershire sauce",
+      "quantity": "2 tbsp",
+      "sort_order": 84,
+      "source": "weekly-plan",
+      "seed_key": "Sauces and condiments:worcestershire sauce"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Active dry yeast",
+      "quantity": "14 g (2 packets)",
+      "sort_order": 85,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:active dry yeast"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Applewood or cherrywood chunks",
+      "quantity": "3 chunks (check existing supply)",
+      "sort_order": 86,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:applewood or cherrywood chunks"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Baking powder",
+      "quantity": "3.5 tsp",
+      "sort_order": 87,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:baking powder"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Baking soda",
+      "quantity": "3.5 tsp",
+      "sort_order": 88,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:baking soda"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Baking spray",
+      "quantity": "1 can (shared cake and pierogi racks)",
+      "sort_order": 89,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:baking spray"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Black pepper",
+      "quantity": "9 tsp total",
+      "sort_order": 90,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:black pepper"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Brewed coffee",
+      "quantity": "1¼ cups (cake; brew from pantry)",
+      "sort_order": 91,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:brewed coffee"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Brown sugar",
+      "quantity": "1⅚ cups + 2 tbsp + 325 g (approx. 1.6 lb; buy 2-lb bag)",
+      "sort_order": 92,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:brown sugar"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Chili powder",
+      "quantity": "3 tsp",
+      "sort_order": 93,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:chili powder"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Cornstarch",
+      "quantity": "1.5 tsp",
+      "sort_order": 94,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:cornstarch"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Dried oregano",
+      "quantity": "2.5 tsp",
+      "sort_order": 95,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:dried oregano"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Garlic powder",
+      "quantity": "4.25 tsp",
+      "sort_order": 96,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:garlic powder"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Granulated sugar",
+      "quantity": "6 11/12 cups + 2 tsp + 246 g (approx. 3.6 lb; buy 4–5 lb)",
+      "sort_order": 97,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:granulated sugar"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Ground cinnamon",
+      "quantity": "3 tbsp + ½ tsp",
+      "sort_order": 98,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:ground cinnamon"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Ground cumin",
+      "quantity": "2 tsp",
+      "sort_order": 99,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:ground cumin"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Ground nutmeg",
+      "quantity": "1 tsp",
+      "sort_order": 100,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:ground nutmeg"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Instant yeast",
+      "quantity": "17 g (3 packets)",
+      "sort_order": 101,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:instant yeast"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Kosher salt",
+      "quantity": "81 g + 10¼ tsp (buy/check supply; dry brines by weight)",
+      "sort_order": 102,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:kosher salt"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Lump charcoal",
+      "quantity": "1 bag (check existing supply)",
+      "sort_order": 103,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:lump charcoal"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Neutral oil",
+      "quantity": "2 qt + 1½ cups + 1 tbsp; buy 3 qt or 1 gallon (katsu/beignets); + ½ cup if using for Yorkshire",
+      "sort_order": 104,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:neutral oil"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Neutral oil or beef drippings",
+      "quantity": "½ cup (Yorkshire puddings; choose either; drippings from roast preferred)",
+      "sort_order": 105,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:neutral oil or beef drippings"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Olive oil",
+      "quantity": "14 tbsp (just under 1 cup)",
+      "sort_order": 106,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:olive oil"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Onion powder",
+      "quantity": "2.5 tsp",
+      "sort_order": 107,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:onion powder"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Pork shoulder (already purchased)",
+      "quantity": "9.7 lb — owned; do not repurchase; check thaw",
+      "sort_order": 108,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:pork shoulder (already purchased)"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Powdered sugar",
+      "quantity": "28 oz + ½ cup (about 30 oz; buy 2 lb)",
+      "sort_order": 109,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:powdered sugar"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Red pepper flakes",
+      "quantity": "1.25 tsp",
+      "sort_order": 110,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:red pepper flakes"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Sea salt",
+      "quantity": "0.5 tsp",
+      "sort_order": 111,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:sea salt"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Seasoned salt",
+      "quantity": "1.5 tsp",
+      "sort_order": 112,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:seasoned salt"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Sesame seeds",
+      "quantity": "1 tbsp",
+      "sort_order": 113,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:sesame seeds"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Sliced almonds",
+      "quantity": "0.5 cup",
+      "sort_order": 114,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:sliced almonds"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Smoked paprika",
+      "quantity": "3 tbsp",
+      "sort_order": 115,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:smoked paprika"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Standing rib roast (already purchased)",
+      "quantity": "8.5 lb — owned; do not repurchase; verify bone-in status and thaw",
+      "sort_order": 116,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:standing rib roast (already purchased)"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Table salt",
+      "quantity": "3¾ tsp + 1½ tbsp + pinch",
+      "sort_order": 117,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:table salt"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Turbinado sugar",
+      "quantity": "8 tsp (crème brûlée; check pantry)",
+      "sort_order": 118,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:turbinado sugar"
+    },
+    {
+      "category": "Pantry check",
+      "name": "Vanilla extract",
+      "quantity": "8 tsp (2 tbsp + 2 tsp)",
+      "sort_order": 119,
+      "source": "weekly-plan",
+      "seed_key": "Pantry check:vanilla extract"
+    },
+    {
+      "category": "Other",
+      "name": "Apple juice",
+      "quantity": "Quantity unspecified; provisional shopping: 1 container (confirm with family)",
+      "sort_order": 120,
+      "source": "weekly-plan",
+      "seed_key": "Other:apple juice"
+    },
+    {
+      "category": "Other",
+      "name": "Biscoff biscuits",
+      "quantity": "150 g (5.3 oz; 1 package)",
+      "sort_order": 121,
+      "source": "weekly-plan",
+      "seed_key": "Other:biscoff biscuits"
+    },
+    {
+      "category": "Other",
+      "name": "Biscoff spread",
+      "quantity": "240 g (8.5 oz; 1 jar)",
+      "sort_order": 122,
+      "source": "weekly-plan",
+      "seed_key": "Other:biscoff spread"
+    },
+    {
+      "category": "Other",
+      "name": "Brandy",
+      "quantity": "1 cup (8 fl oz)",
+      "sort_order": 123,
+      "source": "weekly-plan",
+      "seed_key": "Other:brandy"
+    },
+    {
+      "category": "Other",
+      "name": "Corn Chex cereal",
+      "quantity": "3 cup",
+      "sort_order": 124,
+      "source": "weekly-plan",
+      "seed_key": "Other:corn chex cereal"
+    },
+    {
+      "category": "Other",
+      "name": "Crackers",
+      "quantity": "1 box",
+      "sort_order": 125,
+      "source": "weekly-plan",
+      "seed_key": "Other:crackers"
+    },
+    {
+      "category": "Other",
+      "name": "Cranberry juice",
+      "quantity": "Quantity unspecified; provisional shopping: 1 container (confirm with family)",
+      "sort_order": 126,
+      "source": "weekly-plan",
+      "seed_key": "Other:cranberry juice"
+    },
+    {
+      "category": "Other",
+      "name": "Dark chocolate 64% cacao",
+      "quantity": "8 oz",
+      "sort_order": 127,
+      "source": "weekly-plan",
+      "seed_key": "Other:dark chocolate 64% cacao"
+    },
+    {
+      "category": "Other",
+      "name": "Dutch-process cocoa powder",
+      "quantity": "9¼ oz + 35 g = 10.49 oz (buy ≥12 oz or 2 8-oz cans)",
+      "sort_order": 128,
+      "source": "weekly-plan",
+      "seed_key": "Other:dutch-process cocoa powder"
+    },
+    {
+      "category": "Other",
+      "name": "Garlic bagel chips",
+      "quantity": "1 cup",
+      "sort_order": 129,
+      "source": "weekly-plan",
+      "seed_key": "Other:garlic bagel chips"
+    },
+    {
+      "category": "Other",
+      "name": "Gin",
+      "quantity": "2 cups (16 fl oz)",
+      "sort_order": 130,
+      "source": "weekly-plan",
+      "seed_key": "Other:gin"
+    },
+    {
+      "category": "Other",
+      "name": "Ginger ale",
+      "quantity": "2 bottles (family PDF does not specify size; confirm)",
+      "sort_order": 131,
+      "source": "weekly-plan",
+      "seed_key": "Other:ginger ale"
+    },
+    {
+      "category": "Other",
+      "name": "Graham crackers",
+      "quantity": "2 full sheets (1 package)",
+      "sort_order": 132,
+      "source": "weekly-plan",
+      "seed_key": "Other:graham crackers"
+    },
+    {
+      "category": "Other",
+      "name": "Milk chocolate chips",
+      "quantity": "2 cups (about 12 oz)",
+      "sort_order": 133,
+      "source": "weekly-plan",
+      "seed_key": "Other:milk chocolate chips"
+    },
+    {
+      "category": "Other",
+      "name": "Milk or dark chocolate chips",
+      "quantity": "100 g (3½ oz; can use milk chips from extra bag)",
+      "sort_order": 134,
+      "source": "weekly-plan",
+      "seed_key": "Other:milk or dark chocolate chips"
+    },
+    {
+      "category": "Other",
+      "name": "Mini marshmallows",
+      "quantity": "½ cup",
+      "sort_order": 135,
+      "source": "weekly-plan",
+      "seed_key": "Other:mini marshmallows"
+    },
+    {
+      "category": "Other",
+      "name": "Mixed nuts",
+      "quantity": "1 cup",
+      "sort_order": 136,
+      "source": "weekly-plan",
+      "seed_key": "Other:mixed nuts"
+    },
+    {
+      "category": "Other",
+      "name": "Pecan halves",
+      "quantity": "1 lb + ¼ cup (buy at least 18 oz)",
+      "sort_order": 137,
+      "source": "weekly-plan",
+      "seed_key": "Other:pecan halves"
+    },
+    {
+      "category": "Other",
+      "name": "Prepared coleslaw",
+      "quantity": "1.5 lb",
+      "sort_order": 138,
+      "source": "weekly-plan",
+      "seed_key": "Other:prepared coleslaw"
+    },
+    {
+      "category": "Other",
+      "name": "Prepared potato salad",
+      "quantity": "2 lb",
+      "sort_order": 139,
+      "source": "weekly-plan",
+      "seed_key": "Other:prepared potato salad"
+    },
+    {
+      "category": "Other",
+      "name": "Pretzels",
+      "quantity": "1 cup",
+      "sort_order": 140,
+      "source": "weekly-plan",
+      "seed_key": "Other:pretzels"
+    },
+    {
+      "category": "Other",
+      "name": "Rice Chex cereal",
+      "quantity": "3 cup",
+      "sort_order": 141,
+      "source": "weekly-plan",
+      "seed_key": "Other:rice chex cereal"
+    },
+    {
+      "category": "Other",
+      "name": "Rye whiskey",
+      "quantity": "1 cup (8 fl oz)",
+      "sort_order": 142,
+      "source": "weekly-plan",
+      "seed_key": "Other:rye whiskey"
+    },
+    {
+      "category": "Other",
+      "name": "Semisweet chocolate chips",
+      "quantity": "180 g + 2 oz = 8.35 oz (1 12-oz bag)",
+      "sort_order": 143,
+      "source": "weekly-plan",
+      "seed_key": "Other:semisweet chocolate chips"
+    },
+    {
+      "category": "Other",
+      "name": "Wheat Chex cereal",
+      "quantity": "3 cup",
+      "sort_order": 144,
+      "source": "weekly-plan",
+      "seed_key": "Other:wheat chex cereal"
+    },
+    {
+      "category": "Other",
+      "name": "White chocolate chips",
+      "quantity": "100 g (3½ oz; 1 bag)",
+      "sort_order": 145,
+      "source": "weekly-plan",
+      "seed_key": "Other:white chocolate chips"
+    },
+    {
+      "category": "Optional lunches and breakfast",
+      "name": "Bacon",
+      "quantity": "Optional: 1 lb for Christmas breakfast",
+      "sort_order": 146,
+      "source": "weekly-plan",
+      "seed_key": "Optional lunches and breakfast:bacon"
+    },
+    {
+      "category": "Optional lunches and breakfast",
+      "name": "Deli turkey/ham and provolone",
+      "quantity": "Optional: 1–1½ lb deli meat + 8 oz cheese for sandwich lunches",
+      "sort_order": 147,
+      "source": "weekly-plan",
+      "seed_key": "Optional lunches and breakfast:deli turkey/ham and provolone"
+    },
+    {
+      "category": "Optional lunches and breakfast",
+      "name": "Extra breakfast eggs",
+      "quantity": "Optional: 1 dozen beyond 36 regular recipe eggs",
+      "sort_order": 148,
+      "source": "weekly-plan",
+      "seed_key": "Optional lunches and breakfast:extra breakfast eggs"
+    },
+    {
+      "category": "Optional lunches and breakfast",
+      "name": "Orange juice",
+      "quantity": "Optional: 1 carton for breakfast",
+      "sort_order": 149,
+      "source": "weekly-plan",
+      "seed_key": "Optional lunches and breakfast:orange juice"
+    },
+    {
+      "category": "Optional lunches and breakfast",
+      "name": "Sandwich bread or extra rolls",
+      "quantity": "Optional: 1 loaf or 1 package for lunch",
+      "sort_order": 150,
+      "source": "weekly-plan",
+      "seed_key": "Optional lunches and breakfast:sandwich bread or extra rolls"
+    },
+    {
+      "category": "Optional lunches and breakfast",
+      "name": "Seasonal fruit",
+      "quantity": "Optional: 1–2 lb for snacks/lunch",
+      "sort_order": 151,
+      "source": "weekly-plan",
+      "seed_key": "Optional lunches and breakfast:seasonal fruit"
+    },
+    {
+      "category": "Optional lunches and breakfast",
+      "name": "Soup",
+      "quantity": "Optional: 2 cartons/cans for backup lunches",
+      "sort_order": 152,
+      "source": "weekly-plan",
+      "seed_key": "Optional lunches and breakfast:soup"
+    }
+  ]
+}
