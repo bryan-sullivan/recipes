@@ -130,7 +130,7 @@ Check pantry before shopping. Roast and shoulder already owned. Punch quantities
 - [ ] Sesame seeds — 1 tbsp
 - [ ] Sliced almonds — 0.5 cup
 - [ ] Smoked paprika — 3 tbsp
-- [ ] Standing rib roast (already purchased) — 8.5 lb — owned; do not repurchase; verify bone-in status and thaw
+- [ ] Standing rib roast (already purchased) — 8.5 lb bone-in — owned; do not repurchase; verify thaw
 - [ ] Table salt — 3¾ tsp + 1½ tbsp + pinch
 - [ ] Turbinado sugar — 8 tsp (crème brûlée; check pantry)
 - [ ] Vanilla extract — 8 tsp (2 tbsp + 2 tsp)

@@ -9,7 +9,7 @@ tags: [recipe, christmas, weekly-menu]
 
 [[Weekly Dinner Menu - 2026-12-19]]
 
-Classic ATK recipe with vanilla bean and a crisp turbinado crust. Make the custards Tuesday, torch Wednesday.
+Classic ATK recipe with vanilla bean and a crisp turbinado crust. Make the custards early Christmas Eve (or Wednesday evening), torch and serve Christmas Eve.
 
 **Equipment:** Eight 6-oz ramekins, roasting pan, strainer and kitchen torch · **Time:** 75 minutes plus 2 hours cooling and at least 4½ hours chilling · **Yield:** 8 servings
 
@@ -32,7 +32,7 @@ Classic ATK recipe with vanilla bean and a crisp turbinado crust. Make the custa
 
 4. Lift ramekins onto rack using tongs or mitts. Cool no more than 2 hours, then cover tightly and refrigerate at least 4 hours (overnight preferred).
 
-5. Wednesday near dessert: blot any condensation, sprinkle about a teaspoon of turbinado in an even layer per custard and torch until amber. Rechill uncovered 30–45 minutes per ATK, then serve.
+5. Christmas Eve near dessert: blot any condensation, sprinkle about a teaspoon of turbinado in an even layer per custard and torch until amber. Rechill uncovered 30–45 minutes per ATK, then serve.
 
 **Prep:** Exact source ingredient quantities; instructions paraphrased. Save whites in labeled refrigerated/freezer containers for another use.
 

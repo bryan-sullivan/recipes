@@ -925,7 +925,7 @@
     {
       "category": "Pantry check",
       "name": "Standing rib roast (already purchased)",
-      "quantity": "8.5 lb — owned; do not repurchase; verify bone-in status and thaw",
+      "quantity": "8.5 lb bone-in — owned; do not repurchase; verify thaw",
       "sort_order": 116,
       "source": "weekly-plan",
       "seed_key": "Pantry check:standing rib roast (already purchased)"

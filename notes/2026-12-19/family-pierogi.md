@@ -42,3 +42,7 @@ The supplied family recipe makes about 130 pierogi and serves seven. Serve on Ch
 **Prep:** Exact supplied family ingredients and pasta-machine settings; the batch makes around 130, enough for six plus leftovers. The family recipe does not call for extra side dishes.
 
 [Original family recipe](https://docs.google.com/document/d/1-gRpE_ccVg8LxOUcAZur-OQEw66DbNi1X0bYlXzbioE/edit)
+
+
+## Christmas Eve dessert
+- [America’s Test Kitchen Classic Crème Brûlée](atk-classic-creme-brulee.md) — prepare early Christmas Eve or Wednesday evening.
