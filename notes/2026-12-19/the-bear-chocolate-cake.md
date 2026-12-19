@@ -9,7 +9,7 @@ tags: [recipe, christmas, weekly-menu]
 
 [[Weekly Dinner Menu - 2026-12-19]]
 
-Sarah Mispagel-Lustbader's three-layer cake with airy mousse and dark chocolate frosting. Mousse Wednesday evening or early Thursday; assemble Thursday.
+Sarah Mispagel-Lustbader's three-layer cake with airy mousse and dark chocolate frosting. Mousse Wednesday evening (December 23); bake, fill and frost Thursday (December 24), refrigerate covered overnight for Christmas Day.
 
 **Equipment:** Stand mixer, three 9-inch round pans, instant-read thermometer, refrigerator · **Time:** 12 hours total including chilling · **Yield:** 12–14 servings
 
@@ -58,3 +58,7 @@ Sarah Mispagel-Lustbader's three-layer cake with airy mousse and dark chocolate 
 **Prep:** Original total time 12 hr with 8 hr 15 min chilling; source quantities retained, pasteurized eggs specified for food safety. Original authorship Sarah Mispagel-Lustbader.
 
 [Original source](https://www.foodandwine.com/the-bear-chocolate-cake-7105511) · Original source rating 4.1/5 (43 ratings observed) (not family rating).
+
+## Holiday make-ahead and storage
+
+On December 23, make mousse and refrigerate covered at 40°F or below. On December 24, bake and cool layers, frost and fill with the cold mousse, then chill at least 15 minutes until set. Store the fully assembled cake overnight, covered with a tall cake dome or carrier that does not touch the icing, on a level refrigerator shelf at 40°F or below. Remove about 20–30 minutes before serving December 25; refrigerate leftovers promptly and limit total room-temperature time to 2 hours.

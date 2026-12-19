@@ -9,7 +9,7 @@ tags: [recipe, christmas, family-recipe]
 
 [[Weekly Dinner Menu - 2026-12-19]]
 
-The supplied family recipe makes about 130 pierogi and serves seven. Serve on Christmas Eve with no extra sides.
+The supplied family recipe makes about 130 pierogi and serves seven. Make and freeze Sunday, December 20; boil and serve Christmas Eve with no extra sides.
 
 **Equipment:** Large pot, mixer, pasta machine, 3-inch round cutter, wire rack · **Time:** Allow 2–3 hours for family assembly · **Yield:** 7 servings (about 130 pierogi)
 
@@ -46,3 +46,7 @@ The supplied family recipe makes about 130 pierogi and serves seven. Serve on Ch
 
 ## Christmas Eve dessert
 - [America’s Test Kitchen Classic Crème Brûlée](atk-classic-creme-brulee.md) — prepare early Christmas Eve or Wednesday evening.
+
+## Holiday make-ahead
+
+Sunday: prepare, parboil three minutes, cool and freeze in single layers; bag once solid. Thursday: boil only the dinner portion from frozen, about ten minutes per batch or until cooked through. Keep remaining portions frozen.
