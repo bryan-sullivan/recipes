@@ -1,12 +1,9 @@
 # Wegmans Christmas Week Grocery List — December 19–25, 2026
 
-Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monday. Check pantry before shopping. Roast and shoulder already owned. Punch quantities incomplete.
+Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monday; Saturday taco dinner completed and its ingredients removed. Check pantry before shopping. Roast and shoulder already owned. Punch quantities incomplete.
 
 ## Produce
-- [ ] Avocados — 3
 - [ ] Cherry tomatoes — 1 pint
-- [ ] Cilantro — 1 bunch (½ needed)
-- [ ] Corn kernels — 1 lb
 - [ ] Cucumber — 1
 - [ ] Flat-leaf parsley — 1 bunch
 - [ ] Fresh basil — 1 bunch
@@ -15,14 +12,11 @@ Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monda
 - [ ] Fresh thyme — 10 sprigs plus 2 tsp leaves (1–2 packages)
 - [ ] Garlic — 25 cloves plus 1 whole bulb (buy 4–5 bulbs)
 - [ ] Green beans — 1.5 lb
-- [ ] Jalapeño — 1
 - [ ] Lemon — 3
-- [ ] Limes — 4
 - [ ] Orange — 1
 - [ ] Potatoes (pierogi filling) — 5 lb (family recipe)
 - [ ] Rainbow carrots — 2 lb
-- [ ] Red onion — 1
-- [ ] Roma tomatoes — 3
+- [ ] Red onion — ½ (Italian chopped salad)
 - [ ] Romaine lettuce — 1 head
 - [ ] Russet potatoes — 2½ lb (gratin; if using russets for pierogi, combined 7½ lb)
 - [ ] Shallots — 3
@@ -30,7 +24,7 @@ Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monda
 - [ ] Yellow onions — 2
 
 ## Meat
-- [ ] 80/20 ground beef — 2¼ lb (1½ lb tacos + ¾ lb meatballs; buy 2½ lb)
+- [ ] 80/20 ground beef — ¾ lb (meatballs; buy 1 lb)
 - [ ] Ground pork — ¾ lb (buy 1 lb)
 - [ ] Italian sausage — ¾ lb (buy 1 lb)
 - [ ] Pepperoni — 6 oz
@@ -38,19 +32,18 @@ Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monda
 ## Dairy
 - [ ] Brie wheel — 8 oz
 - [ ] Buttermilk — 2 cups (1 pint; family cornbread only)
-- [ ] Cotija — 3 oz
 - [ ] Cream cheese — 8 oz (optional tea ring frosting)
 - [ ] Crème fraîche — 12 oz (cake; buy 2 × 8-oz tubs if needed)
 - [ ] Gruyère — 16 oz (10 oz gratin + 6 oz mac & cheese)
 - [ ] Heavy cream — 9 cups (72 fl oz; buy 2 quarts + 1 pint)
 - [ ] Large eggs — 34 regular eggs (buy 3 dozen; optional extra for breakfast)
-- [ ] Monterey Jack — 20 oz (8 oz tacos + 8 oz pizza + 4 oz mac)
+- [ ] Monterey Jack — 12 oz (8 oz pizza + 4 oz mac)
 - [ ] Parmesan — 7 oz (buy 8-oz wedge)
 - [ ] Pasteurized large eggs — 10 in-shell pasteurized eggs (cake mousse; buy 1 dozen; do not use unpasteurized raw whites)
 - [ ] Salted butter — 8 oz (2 sticks, shortbread)
 - [ ] Sharp cheddar — 10 oz
-- [ ] Sour cream — 16 oz + 1¼ cups (approx. 26 oz; buy 2 × 16-oz tubs)
-- [ ] Unsalted butter — 75.24 oz (4.70 lb; buy 5 × 1-lb boxes)
+- [ ] Sour cream — 16 oz + ¾ cup (approx. 22 oz; buy 2 × 16-oz tubs)
+- [ ] Unsalted butter — 74.24 oz (4.64 lb; buy 5 × 1-lb boxes)
 - [ ] Velveeta cheese — 1 lb
 - [ ] Whole milk — 14¼ cups (114 fl oz; buy 1 gallon; extra for drinks)
 - [ ] Wisconsin brick cheese or low-moisture mozzarella — 16 oz
@@ -71,16 +64,13 @@ Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monda
 - [ ] Elbow macaroni — 1 lb
 - [ ] Hawaiian sweet rolls — 12 (1 package; optional second for leftovers)
 - [ ] Italian bread loaf — 1
-- [ ] Large flour burrito tortillas — 4 full-size (buy 1 package)
 - [ ] Panko breadcrumbs — 1 cup
 - [ ] Plain breadcrumbs — 0.75 cup
 - [ ] Spaghetti — 16 oz
-- [ ] Tortilla chips — 1 bag
 
 ## Sauces and condiments
 - [ ] Apple cider vinegar — 1 cup
 - [ ] Hot sauce — 1 tsp
-- [ ] Mayonnaise — 2 tbsp
 - [ ] Prepared horseradish — 2 tbsp
 - [ ] Pure maple syrup — 4 tbsp
 - [ ] Red wine vinegar — 2 tbsp
@@ -93,19 +83,18 @@ Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monda
 - [ ] Baking powder — 3.5 tsp
 - [ ] Baking soda — 3.5 tsp
 - [ ] Baking spray — 1 can (shared cake and pierogi racks)
-- [ ] Black pepper — 9 tsp total
+- [ ] Black pepper — 8½ tsp total
 - [ ] Brewed coffee — 1¼ cups (cake; brew from pantry)
 - [ ] Brown sugar — 1⅚ cups + 2 tbsp + 325 g (approx. 1.6 lb; buy 2-lb bag)
-- [ ] Chili powder — 3 tsp
 - [ ] Cornstarch — 1.5 tsp
 - [ ] Dried oregano — 2.5 tsp
-- [ ] Garlic powder — 4.25 tsp
+- [ ] Garlic powder — 3¼ tsp
 - [ ] Granulated sugar — 6 11/12 cups + 1 tsp + 246 g (approx. 3.6 lb; buy 4–5 lb)
 - [ ] Ground cinnamon — 3 tbsp + ½ tsp
-- [ ] Ground cumin — 2 tsp
+- [ ] Ground cumin — 1 tsp
 - [ ] Ground nutmeg — 1 tsp
 - [ ] Instant yeast — 17 g (3 packets)
-- [ ] Kosher salt — 81 g + 9½ tsp (buy/check supply; dry brines by weight)
+- [ ] Kosher salt — 81 g + 8½ tsp (buy/check supply; dry brines by weight)
 - [ ] Lump charcoal — 1 bag (check existing supply)
 - [ ] Neutral oil — 2 qt + ½ cup; buy 3 qt or 1 gallon if needed (beignets); + ½ cup if using for Yorkshire
 - [ ] Neutral oil or beef drippings — ½ cup (Yorkshire puddings; choose either; drippings from roast preferred)

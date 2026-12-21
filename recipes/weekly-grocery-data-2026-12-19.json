@@ -4,35 +4,11 @@
   "items": [
     {
       "category": "Produce",
-      "name": "Avocados",
-      "quantity": "3",
-      "sort_order": 2,
-      "source": "weekly-plan",
-      "seed_key": "Produce:avocados"
-    },
-    {
-      "category": "Produce",
       "name": "Cherry tomatoes",
       "quantity": "1 pint",
       "sort_order": 4,
       "source": "weekly-plan",
       "seed_key": "Produce:cherry tomatoes"
-    },
-    {
-      "category": "Produce",
-      "name": "Cilantro",
-      "quantity": "1 bunch (½ needed)",
-      "sort_order": 5,
-      "source": "weekly-plan",
-      "seed_key": "Produce:cilantro"
-    },
-    {
-      "category": "Produce",
-      "name": "Corn kernels",
-      "quantity": "1 lb",
-      "sort_order": 6,
-      "source": "weekly-plan",
-      "seed_key": "Produce:corn kernels"
     },
     {
       "category": "Produce",
@@ -100,27 +76,11 @@
     },
     {
       "category": "Produce",
-      "name": "Jalapeño",
-      "quantity": "1",
-      "sort_order": 16,
-      "source": "weekly-plan",
-      "seed_key": "Produce:jalapeño"
-    },
-    {
-      "category": "Produce",
       "name": "Lemon",
       "quantity": "3",
       "sort_order": 17,
       "source": "weekly-plan",
       "seed_key": "Produce:lemon"
-    },
-    {
-      "category": "Produce",
-      "name": "Limes",
-      "quantity": "4",
-      "sort_order": 18,
-      "source": "weekly-plan",
-      "seed_key": "Produce:limes"
     },
     {
       "category": "Produce",
@@ -149,18 +109,10 @@
     {
       "category": "Produce",
       "name": "Red onion",
-      "quantity": "1",
+      "quantity": "½ (Italian chopped salad)",
       "sort_order": 22,
       "source": "weekly-plan",
       "seed_key": "Produce:red onion"
-    },
-    {
-      "category": "Produce",
-      "name": "Roma tomatoes",
-      "quantity": "3",
-      "sort_order": 23,
-      "source": "weekly-plan",
-      "seed_key": "Produce:roma tomatoes"
     },
     {
       "category": "Produce",
@@ -205,7 +157,7 @@
     {
       "category": "Meat",
       "name": "80/20 ground beef",
-      "quantity": "2¼ lb (1½ lb tacos + ¾ lb meatballs; buy 2½ lb)",
+      "quantity": "¾ lb (meatballs; buy 1 lb)",
       "sort_order": 30,
       "source": "weekly-plan",
       "seed_key": "Meat:80/20 ground beef"
@@ -252,14 +204,6 @@
     },
     {
       "category": "Dairy",
-      "name": "Cotija",
-      "quantity": "3 oz",
-      "sort_order": 37,
-      "source": "weekly-plan",
-      "seed_key": "Dairy:cotija"
-    },
-    {
-      "category": "Dairy",
       "name": "Cream cheese",
       "quantity": "8 oz (optional tea ring frosting)",
       "sort_order": 38,
@@ -301,7 +245,7 @@
     {
       "category": "Dairy",
       "name": "Monterey Jack",
-      "quantity": "20 oz (8 oz tacos + 8 oz pizza + 4 oz mac)",
+      "quantity": "12 oz (8 oz pizza + 4 oz mac)",
       "sort_order": 43,
       "source": "weekly-plan",
       "seed_key": "Dairy:monterey jack"
@@ -341,7 +285,7 @@
     {
       "category": "Dairy",
       "name": "Sour cream",
-      "quantity": "16 oz + 1¼ cups (approx. 26 oz; buy 2 × 16-oz tubs)",
+      "quantity": "16 oz + ¾ cup (approx. 22 oz; buy 2 × 16-oz tubs)",
       "sort_order": 48,
       "source": "weekly-plan",
       "seed_key": "Dairy:sour cream"
@@ -349,7 +293,7 @@
     {
       "category": "Dairy",
       "name": "Unsalted butter",
-      "quantity": "75.24 oz (4.70 lb; buy 5 × 1-lb boxes)",
+      "quantity": "74.24 oz (4.64 lb; buy 5 × 1-lb boxes)",
       "sort_order": 49,
       "source": "weekly-plan",
       "seed_key": "Dairy:unsalted butter"
@@ -484,14 +428,6 @@
     },
     {
       "category": "Bread, pasta and rice",
-      "name": "Large flour burrito tortillas",
-      "quantity": "4 full-size (buy 1 package)",
-      "sort_order": 69,
-      "source": "weekly-plan",
-      "seed_key": "Bread, pasta and rice:large flour burrito tortillas"
-    },
-    {
-      "category": "Bread, pasta and rice",
       "name": "Panko breadcrumbs",
       "quantity": "1 cup",
       "sort_order": 70,
@@ -515,14 +451,6 @@
       "seed_key": "Bread, pasta and rice:spaghetti"
     },
     {
-      "category": "Bread, pasta and rice",
-      "name": "Tortilla chips",
-      "quantity": "1 bag",
-      "sort_order": 73,
-      "source": "weekly-plan",
-      "seed_key": "Bread, pasta and rice:tortilla chips"
-    },
-    {
       "category": "Sauces and condiments",
       "name": "Apple cider vinegar",
       "quantity": "1 cup",
@@ -537,14 +465,6 @@
       "sort_order": 75,
       "source": "weekly-plan",
       "seed_key": "Sauces and condiments:hot sauce"
-    },
-    {
-      "category": "Sauces and condiments",
-      "name": "Mayonnaise",
-      "quantity": "2 tbsp",
-      "sort_order": 76,
-      "source": "weekly-plan",
-      "seed_key": "Sauces and condiments:mayonnaise"
     },
     {
       "category": "Sauces and condiments",
@@ -629,7 +549,7 @@
     {
       "category": "Pantry check",
       "name": "Black pepper",
-      "quantity": "9 tsp total",
+      "quantity": "8½ tsp total",
       "sort_order": 90,
       "source": "weekly-plan",
       "seed_key": "Pantry check:black pepper"
@@ -652,14 +572,6 @@
     },
     {
       "category": "Pantry check",
-      "name": "Chili powder",
-      "quantity": "3 tsp",
-      "sort_order": 93,
-      "source": "weekly-plan",
-      "seed_key": "Pantry check:chili powder"
-    },
-    {
-      "category": "Pantry check",
       "name": "Cornstarch",
       "quantity": "1.5 tsp",
       "sort_order": 94,
@@ -677,7 +589,7 @@
     {
       "category": "Pantry check",
       "name": "Garlic powder",
-      "quantity": "4.25 tsp",
+      "quantity": "3¼ tsp",
       "sort_order": 96,
       "source": "weekly-plan",
       "seed_key": "Pantry check:garlic powder"
@@ -701,7 +613,7 @@
     {
       "category": "Pantry check",
       "name": "Ground cumin",
-      "quantity": "2 tsp",
+      "quantity": "1 tsp",
       "sort_order": 99,
       "source": "weekly-plan",
       "seed_key": "Pantry check:ground cumin"
@@ -725,7 +637,7 @@
     {
       "category": "Pantry check",
       "name": "Kosher salt",
-      "quantity": "81 g + 9½ tsp (buy/check supply; dry brines by weight)",
+      "quantity": "81 g + 8½ tsp (buy/check supply; dry brines by weight)",
       "sort_order": 102,
       "source": "weekly-plan",
       "seed_key": "Pantry check:kosher salt"
@@ -1266,7 +1178,7 @@
           "previous_category": "Pantry check",
           "previous_quantity": "81 g + 10¼ tsp (buy/check supply; dry brines by weight)",
           "action": "update",
-          "quantity": "81 g + 9½ tsp (buy/check supply; dry brines by weight)"
+          "quantity": "81 g + 8½ tsp (buy/check supply; dry brines by weight)"
         },
         {
           "seed_key": "Pantry check:neutral oil",
@@ -1290,6 +1202,160 @@
           "previous_quantity": "Optional: 1 dozen beyond 36 regular recipe eggs",
           "action": "update",
           "quantity": "Optional: 1 dozen beyond 34 regular recipe eggs"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-tacos-completed",
+      "changes": [
+        {
+          "seed_key": "Produce:avocados",
+          "previous_name": "Avocados",
+          "previous_category": "Produce",
+          "previous_quantity": "3",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Produce:cilantro",
+          "previous_name": "Cilantro",
+          "previous_category": "Produce",
+          "previous_quantity": "1 bunch (½ needed)",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Produce:corn kernels",
+          "previous_name": "Corn kernels",
+          "previous_category": "Produce",
+          "previous_quantity": "1 lb",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Produce:jalapeño",
+          "previous_name": "Jalapeño",
+          "previous_category": "Produce",
+          "previous_quantity": "1",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Produce:limes",
+          "previous_name": "Limes",
+          "previous_category": "Produce",
+          "previous_quantity": "4",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Produce:red onion",
+          "previous_name": "Red onion",
+          "previous_category": "Produce",
+          "previous_quantity": "1",
+          "action": "update",
+          "quantity": "½ (Italian chopped salad)"
+        },
+        {
+          "seed_key": "Produce:roma tomatoes",
+          "previous_name": "Roma tomatoes",
+          "previous_category": "Produce",
+          "previous_quantity": "3",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Meat:80/20 ground beef",
+          "previous_name": "80/20 ground beef",
+          "previous_category": "Meat",
+          "previous_quantity": "2¼ lb (1½ lb tacos + ¾ lb meatballs; buy 2½ lb)",
+          "action": "update",
+          "quantity": "¾ lb (meatballs; buy 1 lb)"
+        },
+        {
+          "seed_key": "Dairy:cotija",
+          "previous_name": "Cotija",
+          "previous_category": "Dairy",
+          "previous_quantity": "3 oz",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Dairy:monterey jack",
+          "previous_name": "Monterey Jack",
+          "previous_category": "Dairy",
+          "previous_quantity": "20 oz (8 oz tacos + 8 oz pizza + 4 oz mac)",
+          "action": "update",
+          "quantity": "12 oz (8 oz pizza + 4 oz mac)"
+        },
+        {
+          "seed_key": "Dairy:sour cream",
+          "previous_name": "Sour cream",
+          "previous_category": "Dairy",
+          "previous_quantity": "16 oz + 1¼ cups (approx. 26 oz; buy 2 × 16-oz tubs)",
+          "action": "update",
+          "quantity": "16 oz + ¾ cup (approx. 22 oz; buy 2 × 16-oz tubs)"
+        },
+        {
+          "seed_key": "Dairy:unsalted butter",
+          "previous_name": "Unsalted butter",
+          "previous_category": "Dairy",
+          "previous_quantity": "75.24 oz (4.70 lb; buy 5 × 1-lb boxes)",
+          "action": "update",
+          "quantity": "74.24 oz (4.64 lb; buy 5 × 1-lb boxes)"
+        },
+        {
+          "seed_key": "Bread, pasta and rice:large flour burrito tortillas",
+          "previous_name": "Large flour burrito tortillas",
+          "previous_category": "Bread, pasta and rice",
+          "previous_quantity": "4 full-size (buy 1 package)",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Bread, pasta and rice:tortilla chips",
+          "previous_name": "Tortilla chips",
+          "previous_category": "Bread, pasta and rice",
+          "previous_quantity": "1 bag",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Sauces and condiments:mayonnaise",
+          "previous_name": "Mayonnaise",
+          "previous_category": "Sauces and condiments",
+          "previous_quantity": "2 tbsp",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Pantry check:black pepper",
+          "previous_name": "Black pepper",
+          "previous_category": "Pantry check",
+          "previous_quantity": "9 tsp total",
+          "action": "update",
+          "quantity": "8½ tsp total"
+        },
+        {
+          "seed_key": "Pantry check:chili powder",
+          "previous_name": "Chili powder",
+          "previous_category": "Pantry check",
+          "previous_quantity": "3 tsp",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Pantry check:garlic powder",
+          "previous_name": "Garlic powder",
+          "previous_category": "Pantry check",
+          "previous_quantity": "4.25 tsp",
+          "action": "update",
+          "quantity": "3¼ tsp"
+        },
+        {
+          "seed_key": "Pantry check:ground cumin",
+          "previous_name": "Ground cumin",
+          "previous_category": "Pantry check",
+          "previous_quantity": "2 tsp",
+          "action": "update",
+          "quantity": "1 tsp"
+        },
+        {
+          "seed_key": "Pantry check:kosher salt",
+          "previous_name": "Kosher salt",
+          "previous_category": "Pantry check",
+          "previous_quantity": "81 g + 9½ tsp (buy/check supply; dry brines by weight)",
+          "action": "update",
+          "quantity": "81 g + 8½ tsp (buy/check supply; dry brines by weight)"
         }
       ]
     }
