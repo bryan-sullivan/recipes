@@ -588,6 +588,37 @@
     state.list.seeded = true;
   }
 
+  // Apply explicit weekly plan revisions only to unmodified, unchecked seed rows.
+  // Seeded lists normally never re-seed, so this reconciles a cancelled meal
+  // without erasing purchased-item history, manual rows, or household edits.
+  async function applyPlanRevisions() {
+    if (!state.list || !Array.isArray(weeklyPlan.revisions) || !weeklyPlan.revisions.length) return;
+    const result = await db.from("grocery_items").select("id,name,category,quantity,source,seed_key,checked")
+      .eq("list_id", state.list.id).eq("source", "weekly-plan").eq("checked", false);
+    if (result.error) throw result.error;
+    const current = new Map((result.data || []).map(item => [item.seed_key, item]));
+    for (const revision of weeklyPlan.revisions) {
+      if (!Array.isArray(revision.changes)) continue;
+      for (const change of revision.changes) {
+        const item = current.get(change.seed_key);
+        if (!item || item.checked || item.source !== "weekly-plan" ||
+            item.name !== change.previous_name || item.category !== change.previous_category ||
+            item.quantity !== change.previous_quantity) continue;
+        let query;
+        if (change.action === "remove" && !weeklyPlan.items.some(entry => entry.seed_key === change.seed_key)) {
+          query = db.from("grocery_items").delete();
+        } else if (change.action === "update" && weeklyPlan.items.some(entry => entry.seed_key === change.seed_key && entry.quantity === change.quantity)) {
+          query = db.from("grocery_items").update({ quantity: change.quantity });
+        } else continue;
+        const changed = await query.eq("list_id", state.list.id).eq("id", item.id)
+          .eq("source", "weekly-plan").eq("checked", false).eq("seed_key", change.seed_key)
+          .eq("name", change.previous_name).eq("category", change.previous_category)
+          .eq("quantity", change.previous_quantity);
+        if (changed.error) throw changed.error;
+      }
+    }
+  }
+
   async function loadItems() {
     if (!state.list) return;
 
@@ -786,6 +817,8 @@
     }
 
     await seedList();
+    let planRevisionError = null;
+    try { await applyPlanRevisions(); } catch (error) { planRevisionError = error; }
 
     show(ui.auth, false);
     show(ui.setup, false);
@@ -798,6 +831,7 @@
 
     await loadItems();
     await subscribeToItems();
+    if (planRevisionError) message(ui.syncStatus, "Plan revision could not sync: " + cleanError(planRevisionError), "error");
   }
 
   async function handleSession(session) {

@@ -4,27 +4,11 @@
   "items": [
     {
       "category": "Produce",
-      "name": "Apple",
-      "quantity": "1 (½ needed for curry)",
-      "sort_order": 1,
-      "source": "weekly-plan",
-      "seed_key": "Produce:apple"
-    },
-    {
-      "category": "Produce",
       "name": "Avocados",
       "quantity": "3",
       "sort_order": 2,
       "source": "weekly-plan",
       "seed_key": "Produce:avocados"
-    },
-    {
-      "category": "Produce",
-      "name": "Carrots",
-      "quantity": "¾ lb regular (buy 1-lb bag)",
-      "sort_order": 3,
-      "source": "weekly-plan",
-      "seed_key": "Produce:carrots"
     },
     {
       "category": "Produce",
@@ -53,7 +37,7 @@
     {
       "category": "Produce",
       "name": "Cucumber",
-      "quantity": "3",
+      "quantity": "1",
       "sort_order": 7,
       "source": "weekly-plan",
       "seed_key": "Produce:cucumber"
@@ -73,14 +57,6 @@
       "sort_order": 9,
       "source": "weekly-plan",
       "seed_key": "Produce:fresh basil"
-    },
-    {
-      "category": "Produce",
-      "name": "Fresh ginger",
-      "quantity": "1 small piece (1 tbsp grated)",
-      "sort_order": 10,
-      "source": "weekly-plan",
-      "seed_key": "Produce:fresh ginger"
     },
     {
       "category": "Produce",
@@ -109,7 +85,7 @@
     {
       "category": "Produce",
       "name": "Garlic",
-      "quantity": "28 cloves plus 1 whole bulb (buy 4–5 bulbs)",
+      "quantity": "25 cloves plus 1 whole bulb (buy 4–5 bulbs)",
       "sort_order": 14,
       "source": "weekly-plan",
       "seed_key": "Produce:garlic"
@@ -221,18 +197,10 @@
     {
       "category": "Produce",
       "name": "Yellow onions",
-      "quantity": "4",
+      "quantity": "2",
       "sort_order": 28,
       "source": "weekly-plan",
       "seed_key": "Produce:yellow onions"
-    },
-    {
-      "category": "Produce",
-      "name": "Yukon Gold potatoes",
-      "quantity": "1 lb",
-      "sort_order": 29,
-      "source": "weekly-plan",
-      "seed_key": "Produce:yukon gold potatoes"
     },
     {
       "category": "Meat",
@@ -241,14 +209,6 @@
       "sort_order": 30,
       "source": "weekly-plan",
       "seed_key": "Meat:80/20 ground beef"
-    },
-    {
-      "category": "Meat",
-      "name": "Boneless skinless chicken breast",
-      "quantity": "1.5 lb",
-      "sort_order": 31,
-      "source": "weekly-plan",
-      "seed_key": "Meat:boneless skinless chicken breast"
     },
     {
       "category": "Meat",
@@ -333,7 +293,7 @@
     {
       "category": "Dairy",
       "name": "Large eggs",
-      "quantity": "36 regular eggs (3 dozen; optional extra for breakfast)",
+      "quantity": "34 regular eggs (buy 3 dozen; optional extra for breakfast)",
       "sort_order": 42,
       "source": "weekly-plan",
       "seed_key": "Dairy:large eggs"
@@ -428,14 +388,6 @@
     },
     {
       "category": "Canned and jarred",
-      "name": "Chicken stock",
-      "quantity": "4 cups (1 quart)",
-      "sort_order": 54,
-      "source": "weekly-plan",
-      "seed_key": "Canned and jarred:chicken stock"
-    },
-    {
-      "category": "Canned and jarred",
       "name": "Crushed tomatoes (28-oz cans)",
       "quantity": "3 × 28-oz cans",
       "sort_order": 55,
@@ -449,14 +401,6 @@
       "sort_order": 56,
       "source": "weekly-plan",
       "seed_key": "Canned and jarred:frozen lemonade concentrate"
-    },
-    {
-      "category": "Canned and jarred",
-      "name": "Japanese curry roux",
-      "quantity": "1 box (7–8 oz, mild)",
-      "sort_order": 57,
-      "source": "weekly-plan",
-      "seed_key": "Canned and jarred:japanese curry roux"
     },
     {
       "category": "Canned and jarred",
@@ -501,7 +445,7 @@
     {
       "category": "Bread, pasta and rice",
       "name": "All-purpose flour",
-      "quantity": "3,395 g maximum (7.49 lb; buy two 5-lb bags; includes up to 850 g for beignets; Gold Medal/Pillsbury unbleached)",
+      "quantity": "3,335 g maximum (7.35 lb; buy two 5-lb bags; includes up to 850 g for beignets; Gold Medal/Pillsbury unbleached)",
       "sort_order": 63,
       "source": "weekly-plan",
       "seed_key": "Bread, pasta and rice:all-purpose flour"
@@ -540,14 +484,6 @@
     },
     {
       "category": "Bread, pasta and rice",
-      "name": "Jasmine rice",
-      "quantity": "1½ cups dry",
-      "sort_order": 68,
-      "source": "weekly-plan",
-      "seed_key": "Bread, pasta and rice:jasmine rice"
-    },
-    {
-      "category": "Bread, pasta and rice",
       "name": "Large flour burrito tortillas",
       "quantity": "4 full-size (buy 1 package)",
       "sort_order": 69,
@@ -557,7 +493,7 @@
     {
       "category": "Bread, pasta and rice",
       "name": "Panko breadcrumbs",
-      "quantity": "3 cup",
+      "quantity": "1 cup",
       "sort_order": 70,
       "source": "weekly-plan",
       "seed_key": "Bread, pasta and rice:panko breadcrumbs"
@@ -636,35 +572,11 @@
     },
     {
       "category": "Sauces and condiments",
-      "name": "Rice vinegar",
-      "quantity": "2 tbsp",
-      "sort_order": 80,
-      "source": "weekly-plan",
-      "seed_key": "Sauces and condiments:rice vinegar"
-    },
-    {
-      "category": "Sauces and condiments",
       "name": "Smoky barbecue sauce",
       "quantity": "1 bottle",
       "sort_order": 81,
       "source": "weekly-plan",
       "seed_key": "Sauces and condiments:smoky barbecue sauce"
-    },
-    {
-      "category": "Sauces and condiments",
-      "name": "Soy sauce",
-      "quantity": "1 tbsp",
-      "sort_order": 82,
-      "source": "weekly-plan",
-      "seed_key": "Sauces and condiments:soy sauce"
-    },
-    {
-      "category": "Sauces and condiments",
-      "name": "Toasted sesame oil",
-      "quantity": "1 tsp",
-      "sort_order": 83,
-      "source": "weekly-plan",
-      "seed_key": "Sauces and condiments:toasted sesame oil"
     },
     {
       "category": "Sauces and condiments",
@@ -773,7 +685,7 @@
     {
       "category": "Pantry check",
       "name": "Granulated sugar",
-      "quantity": "6 11/12 cups + 2 tsp + 246 g (approx. 3.6 lb; buy 4–5 lb)",
+      "quantity": "6 11/12 cups + 1 tsp + 246 g (approx. 3.6 lb; buy 4–5 lb)",
       "sort_order": 97,
       "source": "weekly-plan",
       "seed_key": "Pantry check:granulated sugar"
@@ -813,7 +725,7 @@
     {
       "category": "Pantry check",
       "name": "Kosher salt",
-      "quantity": "81 g + 10¼ tsp (buy/check supply; dry brines by weight)",
+      "quantity": "81 g + 9½ tsp (buy/check supply; dry brines by weight)",
       "sort_order": 102,
       "source": "weekly-plan",
       "seed_key": "Pantry check:kosher salt"
@@ -829,7 +741,7 @@
     {
       "category": "Pantry check",
       "name": "Neutral oil",
-      "quantity": "2 qt + 1½ cups + 1 tbsp; buy 3 qt or 1 gallon (katsu/beignets); + ½ cup if using for Yorkshire",
+      "quantity": "2 qt + ½ cup; buy 3 qt or 1 gallon if needed (beignets); + ½ cup if using for Yorkshire",
       "sort_order": 104,
       "source": "weekly-plan",
       "seed_key": "Pantry check:neutral oil"
@@ -897,14 +809,6 @@
       "sort_order": 112,
       "source": "weekly-plan",
       "seed_key": "Pantry check:seasoned salt"
-    },
-    {
-      "category": "Pantry check",
-      "name": "Sesame seeds",
-      "quantity": "1 tbsp",
-      "sort_order": 113,
-      "source": "weekly-plan",
-      "seed_key": "Pantry check:sesame seeds"
     },
     {
       "category": "Pantry check",
@@ -1181,7 +1085,7 @@
     {
       "category": "Optional lunches and breakfast",
       "name": "Extra breakfast eggs",
-      "quantity": "Optional: 1 dozen beyond 36 regular recipe eggs",
+      "quantity": "Optional: 1 dozen beyond 34 regular recipe eggs",
       "sort_order": 148,
       "source": "weekly-plan",
       "seed_key": "Optional lunches and breakfast:extra breakfast eggs"
@@ -1217,6 +1121,177 @@
       "sort_order": 152,
       "source": "weekly-plan",
       "seed_key": "Optional lunches and breakfast:soup"
+    }
+  ],
+  "revisions": [
+    {
+      "id": "2026-12-21-curry-cancelled",
+      "changes": [
+        {
+          "seed_key": "Produce:apple",
+          "previous_name": "Apple",
+          "previous_category": "Produce",
+          "previous_quantity": "1 (½ needed for curry)",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Produce:carrots",
+          "previous_name": "Carrots",
+          "previous_category": "Produce",
+          "previous_quantity": "¾ lb regular (buy 1-lb bag)",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Produce:cucumber",
+          "previous_name": "Cucumber",
+          "previous_category": "Produce",
+          "previous_quantity": "3",
+          "action": "update",
+          "quantity": "1"
+        },
+        {
+          "seed_key": "Produce:fresh ginger",
+          "previous_name": "Fresh ginger",
+          "previous_category": "Produce",
+          "previous_quantity": "1 small piece (1 tbsp grated)",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Produce:garlic",
+          "previous_name": "Garlic",
+          "previous_category": "Produce",
+          "previous_quantity": "28 cloves plus 1 whole bulb (buy 4–5 bulbs)",
+          "action": "update",
+          "quantity": "25 cloves plus 1 whole bulb (buy 4–5 bulbs)"
+        },
+        {
+          "seed_key": "Produce:yellow onions",
+          "previous_name": "Yellow onions",
+          "previous_category": "Produce",
+          "previous_quantity": "4",
+          "action": "update",
+          "quantity": "2"
+        },
+        {
+          "seed_key": "Produce:yukon gold potatoes",
+          "previous_name": "Yukon Gold potatoes",
+          "previous_category": "Produce",
+          "previous_quantity": "1 lb",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Meat:boneless skinless chicken breast",
+          "previous_name": "Boneless skinless chicken breast",
+          "previous_category": "Meat",
+          "previous_quantity": "1.5 lb",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Dairy:large eggs",
+          "previous_name": "Large eggs",
+          "previous_category": "Dairy",
+          "previous_quantity": "36 regular eggs (3 dozen; optional extra for breakfast)",
+          "action": "update",
+          "quantity": "34 regular eggs (buy 3 dozen; optional extra for breakfast)"
+        },
+        {
+          "seed_key": "Canned and jarred:chicken stock",
+          "previous_name": "Chicken stock",
+          "previous_category": "Canned and jarred",
+          "previous_quantity": "4 cups (1 quart)",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Canned and jarred:japanese curry roux",
+          "previous_name": "Japanese curry roux",
+          "previous_category": "Canned and jarred",
+          "previous_quantity": "1 box (7–8 oz, mild)",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Bread, pasta and rice:all-purpose flour",
+          "previous_name": "All-purpose flour",
+          "previous_category": "Bread, pasta and rice",
+          "previous_quantity": "3,395 g maximum (7.49 lb; buy two 5-lb bags; includes up to 850 g for beignets; Gold Medal/Pillsbury unbleached)",
+          "action": "update",
+          "quantity": "3,335 g maximum (7.35 lb; buy two 5-lb bags; includes up to 850 g for beignets; Gold Medal/Pillsbury unbleached)"
+        },
+        {
+          "seed_key": "Bread, pasta and rice:jasmine rice",
+          "previous_name": "Jasmine rice",
+          "previous_category": "Bread, pasta and rice",
+          "previous_quantity": "1½ cups dry",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Bread, pasta and rice:panko breadcrumbs",
+          "previous_name": "Panko breadcrumbs",
+          "previous_category": "Bread, pasta and rice",
+          "previous_quantity": "3 cup",
+          "action": "update",
+          "quantity": "1 cup"
+        },
+        {
+          "seed_key": "Sauces and condiments:rice vinegar",
+          "previous_name": "Rice vinegar",
+          "previous_category": "Sauces and condiments",
+          "previous_quantity": "2 tbsp",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Sauces and condiments:soy sauce",
+          "previous_name": "Soy sauce",
+          "previous_category": "Sauces and condiments",
+          "previous_quantity": "1 tbsp",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Sauces and condiments:toasted sesame oil",
+          "previous_name": "Toasted sesame oil",
+          "previous_category": "Sauces and condiments",
+          "previous_quantity": "1 tsp",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Pantry check:granulated sugar",
+          "previous_name": "Granulated sugar",
+          "previous_category": "Pantry check",
+          "previous_quantity": "6 11/12 cups + 2 tsp + 246 g (approx. 3.6 lb; buy 4–5 lb)",
+          "action": "update",
+          "quantity": "6 11/12 cups + 1 tsp + 246 g (approx. 3.6 lb; buy 4–5 lb)"
+        },
+        {
+          "seed_key": "Pantry check:kosher salt",
+          "previous_name": "Kosher salt",
+          "previous_category": "Pantry check",
+          "previous_quantity": "81 g + 10¼ tsp (buy/check supply; dry brines by weight)",
+          "action": "update",
+          "quantity": "81 g + 9½ tsp (buy/check supply; dry brines by weight)"
+        },
+        {
+          "seed_key": "Pantry check:neutral oil",
+          "previous_name": "Neutral oil",
+          "previous_category": "Pantry check",
+          "previous_quantity": "2 qt + 1½ cups + 1 tbsp; buy 3 qt or 1 gallon (katsu/beignets); + ½ cup if using for Yorkshire",
+          "action": "update",
+          "quantity": "2 qt + ½ cup; buy 3 qt or 1 gallon if needed (beignets); + ½ cup if using for Yorkshire"
+        },
+        {
+          "seed_key": "Pantry check:sesame seeds",
+          "previous_name": "Sesame seeds",
+          "previous_category": "Pantry check",
+          "previous_quantity": "1 tbsp",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Optional lunches and breakfast:extra breakfast eggs",
+          "previous_name": "Extra breakfast eggs",
+          "previous_category": "Optional lunches and breakfast",
+          "previous_quantity": "Optional: 1 dozen beyond 36 regular recipe eggs",
+          "action": "update",
+          "quantity": "Optional: 1 dozen beyond 34 regular recipe eggs"
+        }
+      ]
     }
   ]
 }

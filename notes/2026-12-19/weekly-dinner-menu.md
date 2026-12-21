@@ -5,8 +5,8 @@
 ## Dinners
 
 - Saturday: [Blackstone Mexican Smash Tacos with Street Corn](blackstone-mexican-smash-tacos-with-street-corn.md) — 4 large tacos (3 diners + 1 spare); Mexican street corn, guacamole and chips. (40 min · Blackstone)
-- Sunday: [Detroit-Style Pizza Night: Pepperoni and Sausage](detroit-style-two-pan-pizza-and-italian-salad.md) — Pepperoni pizza and roasted garlic–sausage pizza; Italian chopped salad. (3½–4 hr including proof · double oven)
-- Monday: [Japanese Chicken Katsu Curry with Sesame Cucumbers](japanese-chicken-katsu-curry-with-sesame-cucumbers.md) — Crispy chicken cutlets, curry sauce, rice and sesame cucumbers. (75 min · stovetop)
+- Sunday: Pizza moved to Monday; family pierogi production remains scheduled. Sunday dinner not recorded.
+- Monday: [Detroit-Style Pizza Night: Pepperoni and Sausage](detroit-style-two-pan-pizza-and-italian-salad.md) — Moved from Sunday. Pepperoni pizza and roasted garlic–sausage pizza; Italian chopped salad. (3½–4 hr including proof · double oven); curry cancelled.
 - Tuesday: [The Bear Spaghetti Pomodoro with Meatballs and Garlic Bread](the-bear-pasta-pomodoro-with-meatballs-and-garlic-bread.md) — Welcome dinner for four; homemade meatballs and garlic bread. (80 min · stovetop + oven)
 - Wednesday: [Kamado Pulled Pork BBQ Feast](kamado-smoked-pulled-pork-hawaiian-rolls.md) — 9.7 lb shoulder, Hawaiian rolls, purchased coleslaw and potato salad, mac and cheese, family cornbread. (12–16+ hr · Kamado and oven)
 - Thursday: [Family Pierogi — Christmas Eve](family-pierogi.md) — Sunday-made frozen pierogi; no additional sides. Dessert: ATK crème brûlée. (Family recipe · stovetop)
@@ -44,8 +44,8 @@
 - [Cranberry Pecan Baked Brie](cranberry-pecan-baked-brie.md)
 
 ## Lunch
-- Sat–Mon: Leftover beef tacos or pizza, grilled cheese, soup, fruit; save katsu components separately.
-- Tuesday: Leftover katsu rice bowls or deli sandwiches; save room for pasta.
+- Sat–Mon: Leftover beef tacos, grilled cheese, soup or fruit.
+- Tuesday: Leftover Detroit pizza or deli sandwiches; save room for pasta.
 - Wednesday: Leftover meatball subs, pasta, or sandwich buffet while pork smokes.
 - Thursday: Pulled pork sliders, slaw and mac and cheese; avoid cooking a second lunch.
 - Friday: Tea ring and beignets for breakfast; light soup, sandwich or leftover pierogi at lunch; Brie snack.
@@ -63,24 +63,21 @@ All times Eastern; dinner 5:30 p.m. These are approximate windows; keep temperat
 - **5:00–5:30 p.m.** — Heat Blackstone, char corn and cook [smash tacos](blackstone-mexican-smash-tacos-with-street-corn.md) in batches; verify beef 160°F. Serve with chips and guacamole.
 - **5:30 p.m.** — Dinner. Refrigerate leftovers promptly.
 
-### Sunday, December 20 — Family pierogi production; Detroit pizza
+### Sunday, December 20 — Family pierogi production; pizza postponed
 - **8:30–9:15 a.m.** — Start [pierogi](family-pierogi.md): clear freezer shelves, set up pasta machine, cutter, racks and pans. Peel/boil potatoes and blend warm filling with cheese. Spread in shallow containers and chill.
 - **9:15–9:45 a.m.** — Mix and rest dough; divide into eight covered portions. Make assembly line for rolling, filling, crimping and parboiling.
 - **9:45 a.m.–12:30 p.m.** — Roll, fill and seal approximately 130 pierogi with family. Parboil batches for 3 minutes as specified in family recipe, drain, cool promptly and freeze in single layers on sprayed racks/trays. Keep each batch moving to freezer; do not leave the full batch out.
 - **12:30–1:15 p.m.** — Lunch and cleanup. Once pierogi are frozen solid, transfer to labeled freezer bags (later today if needed); reserve Christmas Eve dinner portion, keep remainder frozen.
-- **1:30–2:00 p.m.** — Mix and knead [Detroit pizza dough](detroit-style-two-pan-pizza-and-italian-salad.md); first proof until doubled, approximately 2 hours.
 - **2:00–3:00 p.m.** — Cut shortbread as directed, rechill briefly, bake at 325°F about 33 minutes; cool fully. If using mold/tart method, allow longer and use the second oven.
+- **Evening** — Pizza postponed to Monday; Sunday dinner not recorded. Confirm pierogi frozen and bagged.
+
+### Monday, December 21 — Sugar cookies and Detroit pizza
+- **10:00–11:15 a.m.** — Set butter out briefly to soften. Mix, roll in sugar and bake [soft & chewy sugar cookies](family-sugar-cookies.md) at 375°F, rotate trays halfway and check at 12 minutes (family method); cool on racks, then store airtight.
+- **1:30–2:00 p.m.** — Mix and knead [Detroit pizza dough](detroit-style-two-pan-pizza-and-italian-salad.md); first proof until doubled, approximately 2 hours.
 - **3:00–4:00 p.m.** — Pizza sauce simmers 25–35 min; cook sausage, caramelize onion and soften garlic. Cube cheeses, prep pepperoni and salad ingredients.
 - **4:00–4:45 p.m.** — Stretch dough into two oiled pans; rest 15 minutes if it resists and proof 30–60 minutes until puffy. Preheat both ovens (or suitable racks) to 500–525°F as pans allow.
 - **4:50–5:20 p.m.** — Top pepperoni and sausage pizzas; bake 12–18 minutes, check bottom crust, unmold and cool 5 minutes. Dress salad just before serving.
-- **5:30 p.m.** — Dinner. Confirm pierogi are frozen and bagged; save leftover pizza.
-
-### Monday, December 21 — Sugar cookies and katsu
-- **10:00–11:15 a.m.** — Set butter out briefly to soften. Mix, roll in sugar and bake [soft & chewy sugar cookies](family-sugar-cookies.md) at 375°F, rotate trays halfway and check at 12 minutes (family method); cool on racks, then store airtight.
-- **3:30–4:00 p.m.** — Set out curry roux, rice, chicken, panko and vegetables. Slice cucumber, salt 10 min, drain and dress; refrigerate.
-- **4:00–4:40 p.m.** — Start [curry](japanese-chicken-katsu-curry-with-sesame-cucumbers.md) (sauté aromatics; simmer vegetables 20–25 min, dissolve roux); cook rice according to package. Pound/cut chicken, set breading station.
-- **4:40–5:25 p.m.** — Bread and fry cutlets in batches at 350°F; verify 165°F, drain on wire rack. Keep curry hot and cucumbers cold.
-- **5:30 p.m.** — Dinner. Pack leftover cutlets separately from curry and rice. Check pork/roast thaw progress.
+- **5:30 p.m.** — Dinner. Save leftover pizza; check pork/roast thaw progress.
 
 ### Tuesday, December 22 — Tea rings, cookie doughs, pasta, pork prep and overnight smoke
 - **8:15–8:45 a.m.** — Mix and knead [tea ring](family-tea-rings.md) dough. Proof at least 1 hour until doubled.
