@@ -6,7 +6,7 @@
 
 - Saturday: [Blackstone Mexican Smash Tacos with Street Corn](blackstone-mexican-smash-tacos-with-street-corn.md) — 4 large tacos (3 diners + 1 spare); Mexican street corn, guacamole and chips. (40 min · Blackstone)
 - Sunday: Pizza moved to Monday; family pierogi production remains scheduled. Sunday dinner not recorded.
-- Monday: [Detroit-Style Pizza Night: Pepperoni and Sausage](detroit-style-two-pan-pizza-and-italian-salad.md) — Moved from Sunday. Pepperoni pizza and roasted garlic–sausage pizza; Italian chopped salad. (3½–4 hr including proof · double oven); curry cancelled.
+- Monday: [Detroit-Style Pizza Night: Pepperoni and Sausage](detroit-style-two-pan-pizza-and-italian-salad.md) — Moved from Sunday. Pepperoni pizza and roasted garlic–sausage pizza; no side salad. (3½–4 hr including proof · double oven); curry cancelled.
 - Tuesday: [The Bear Spaghetti Pomodoro with Meatballs and Garlic Bread](the-bear-pasta-pomodoro-with-meatballs-and-garlic-bread.md) — Welcome dinner for four; homemade meatballs and garlic bread. (80 min · stovetop + oven)
 - Wednesday: [Kamado Pulled Pork BBQ Feast](kamado-smoked-pulled-pork-hawaiian-rolls.md) — 9.7 lb shoulder, Hawaiian rolls, purchased coleslaw and potato salad, mac and cheese, family cornbread. (12–16+ hr · Kamado and oven)
 - Thursday: [Family Pierogi — Christmas Eve](family-pierogi.md) — Sunday-made frozen pierogi; no additional sides. Dessert: ATK crème brûlée. (Family recipe · stovetop)
@@ -74,9 +74,9 @@ All times Eastern; dinner 5:30 p.m. These are approximate windows; keep temperat
 ### Monday, December 21 — Sugar cookies and Detroit pizza
 - **10:00–11:15 a.m.** — Set butter out briefly to soften. Mix, roll in sugar and bake [soft & chewy sugar cookies](family-sugar-cookies.md) at 375°F, rotate trays halfway and check at 12 minutes (family method); cool on racks, then store airtight.
 - **1:30–2:00 p.m.** — Mix and knead [Detroit pizza dough](detroit-style-two-pan-pizza-and-italian-salad.md); first proof until doubled, approximately 2 hours.
-- **3:00–4:00 p.m.** — Pizza sauce simmers 25–35 min; cook sausage, caramelize onion and soften garlic. Cube cheeses, prep pepperoni and salad ingredients.
+- **3:00–4:00 p.m.** — Pizza sauce simmers 25–35 min; cook sausage, caramelize onion and soften garlic. Cube cheeses and prep pepperoni.
 - **4:00–4:45 p.m.** — Stretch dough into two oiled pans; rest 15 minutes if it resists and proof 30–60 minutes until puffy. Preheat both ovens (or suitable racks) to 500–525°F as pans allow.
-- **4:50–5:20 p.m.** — Top pepperoni and sausage pizzas; bake 12–18 minutes, check bottom crust, unmold and cool 5 minutes. Dress salad just before serving.
+- **4:50–5:20 p.m.** — Top pepperoni and sausage pizzas; bake 12–18 minutes, check bottom crust, unmold and cool 5 minutes.
 - **5:30 p.m.** — Dinner. Save leftover pizza; check pork/roast thaw progress.
 
 ### Tuesday, December 22 — Tea rings, cookie doughs, pasta, pork prep and overnight smoke

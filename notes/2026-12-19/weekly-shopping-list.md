@@ -1,10 +1,8 @@
 # Wegmans Christmas Week Grocery List — December 19–25, 2026
 
-Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monday; Saturday taco dinner and Sunday pierogi production completed; their ingredient portions removed. Check pantry before shopping. Roast and shoulder already owned. Punch quantities incomplete.
+Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monday; Saturday taco dinner and Sunday pierogi production completed; their ingredient portions removed. Pizza side salad cancelled; two pizzas unchanged. Check pantry before shopping. Roast and shoulder already owned. Punch quantities incomplete.
 
 ## Produce
-- [ ] Cherry tomatoes — 1 pint
-- [ ] Cucumber — 1
 - [ ] Flat-leaf parsley — 1 bunch
 - [ ] Fresh basil — 1 bunch
 - [ ] Fresh pineapple — 1
@@ -15,8 +13,6 @@ Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monda
 - [ ] Lemon — 3
 - [ ] Orange — 1
 - [ ] Rainbow carrots — 2 lb
-- [ ] Red onion — ½ (Italian chopped salad)
-- [ ] Romaine lettuce — 1 head
 - [ ] Russet potatoes — 2½ lb (gratin only)
 - [ ] Shallots — 3
 - [ ] Vanilla bean — 1 whole bean (crème brûlée)
@@ -37,7 +33,7 @@ Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monda
 - [ ] Heavy cream — 9 cups (72 fl oz; buy 2 quarts + 1 pint)
 - [ ] Large eggs — 31 regular eggs (buy 3 dozen; optional extra for breakfast)
 - [ ] Monterey Jack — 12 oz (8 oz pizza + 4 oz mac)
-- [ ] Parmesan — 7 oz (buy 8-oz wedge)
+- [ ] Parmesan — 6 oz (buy 8-oz wedge)
 - [ ] Pasteurized large eggs — 10 in-shell pasteurized eggs (cake mousse; buy 1 dozen; do not use unpasteurized raw whites)
 - [ ] Salted butter — 8 oz (2 sticks, shortbread)
 - [ ] Sharp cheddar — 10 oz
@@ -51,7 +47,6 @@ Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monda
 - [ ] Crushed tomatoes (28-oz cans) — 3 × 28-oz cans
 - [ ] Frozen lemonade concentrate — 1 can (confirm family preferred size)
 - [ ] Maraschino cherries — 1 jar
-- [ ] Pepperoncini — 0.25 cup
 - [ ] Sweetened condensed milk — 1 × 14-oz can
 - [ ] Tomato paste — 3 tbsp (1 small can or tube)
 - [ ] Whole berry cranberry sauce — 0.5 cup
@@ -71,7 +66,6 @@ Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monda
 - [ ] Hot sauce — 1 tsp
 - [ ] Prepared horseradish — 2 tbsp
 - [ ] Pure maple syrup — 4 tbsp
-- [ ] Red wine vinegar — 2 tbsp
 - [ ] Smoky barbecue sauce — 1 bottle
 - [ ] Worcestershire sauce — 2 tbsp
 
@@ -85,7 +79,7 @@ Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monda
 - [ ] Brewed coffee — 1¼ cups (cake; brew from pantry)
 - [ ] Brown sugar — 1⅚ cups + 2 tbsp + 325 g (approx. 1.6 lb; buy 2-lb bag)
 - [ ] Cornstarch — 1.5 tsp
-- [ ] Dried oregano — 2.5 tsp
+- [ ] Dried oregano — 2 tsp
 - [ ] Garlic powder — 3¼ tsp
 - [ ] Granulated sugar — 6 11/12 cups + 1 tsp + 246 g (approx. 3.6 lb; buy 4–5 lb)
 - [ ] Ground cinnamon — 3 tbsp + ½ tsp
@@ -96,7 +90,7 @@ Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monda
 - [ ] Lump charcoal — 1 bag (check existing supply)
 - [ ] Neutral oil — 2 qt + ½ cup; buy 3 qt or 1 gallon if needed (beignets); + ½ cup if using for Yorkshire
 - [ ] Neutral oil or beef drippings — ½ cup (Yorkshire puddings; choose either; drippings from roast preferred)
-- [ ] Olive oil — 14 tbsp (just under 1 cup)
+- [ ] Olive oil — 11 tbsp (just under ¾ cup)
 - [ ] Onion powder — 2.5 tsp
 - [ ] Pork shoulder (already purchased) — 9.7 lb — owned; do not repurchase; check thaw
 - [ ] Powdered sugar — 28 oz + ½ cup (about 30 oz; buy 2 lb)

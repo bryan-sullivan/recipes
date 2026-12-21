@@ -4,22 +4,6 @@
   "items": [
     {
       "category": "Produce",
-      "name": "Cherry tomatoes",
-      "quantity": "1 pint",
-      "sort_order": 4,
-      "source": "weekly-plan",
-      "seed_key": "Produce:cherry tomatoes"
-    },
-    {
-      "category": "Produce",
-      "name": "Cucumber",
-      "quantity": "1",
-      "sort_order": 7,
-      "source": "weekly-plan",
-      "seed_key": "Produce:cucumber"
-    },
-    {
-      "category": "Produce",
       "name": "Flat-leaf parsley",
       "quantity": "1 bunch",
       "sort_order": 8,
@@ -97,22 +81,6 @@
       "sort_order": 21,
       "source": "weekly-plan",
       "seed_key": "Produce:rainbow carrots"
-    },
-    {
-      "category": "Produce",
-      "name": "Red onion",
-      "quantity": "½ (Italian chopped salad)",
-      "sort_order": 22,
-      "source": "weekly-plan",
-      "seed_key": "Produce:red onion"
-    },
-    {
-      "category": "Produce",
-      "name": "Romaine lettuce",
-      "quantity": "1 head",
-      "sort_order": 24,
-      "source": "weekly-plan",
-      "seed_key": "Produce:romaine lettuce"
     },
     {
       "category": "Produce",
@@ -245,7 +213,7 @@
     {
       "category": "Dairy",
       "name": "Parmesan",
-      "quantity": "7 oz (buy 8-oz wedge)",
+      "quantity": "6 oz (buy 8-oz wedge)",
       "sort_order": 44,
       "source": "weekly-plan",
       "seed_key": "Dairy:parmesan"
@@ -337,14 +305,6 @@
       "sort_order": 58,
       "source": "weekly-plan",
       "seed_key": "Canned and jarred:maraschino cherries"
-    },
-    {
-      "category": "Canned and jarred",
-      "name": "Pepperoncini",
-      "quantity": "0.25 cup",
-      "sort_order": 59,
-      "source": "weekly-plan",
-      "seed_key": "Canned and jarred:pepperoncini"
     },
     {
       "category": "Canned and jarred",
@@ -468,14 +428,6 @@
     },
     {
       "category": "Sauces and condiments",
-      "name": "Red wine vinegar",
-      "quantity": "2 tbsp",
-      "sort_order": 79,
-      "source": "weekly-plan",
-      "seed_key": "Sauces and condiments:red wine vinegar"
-    },
-    {
-      "category": "Sauces and condiments",
       "name": "Smoky barbecue sauce",
       "quantity": "1 bottle",
       "sort_order": 81,
@@ -565,7 +517,7 @@
     {
       "category": "Pantry check",
       "name": "Dried oregano",
-      "quantity": "2.5 tsp",
+      "quantity": "2 tsp",
       "sort_order": 95,
       "source": "weekly-plan",
       "seed_key": "Pantry check:dried oregano"
@@ -653,7 +605,7 @@
     {
       "category": "Pantry check",
       "name": "Olive oil",
-      "quantity": "14 tbsp (just under 1 cup)",
+      "quantity": "11 tbsp (just under ¾ cup)",
       "sort_order": 106,
       "source": "weekly-plan",
       "seed_key": "Pantry check:olive oil"
@@ -1042,8 +994,7 @@
           "previous_name": "Cucumber",
           "previous_category": "Produce",
           "previous_quantity": "3",
-          "action": "update",
-          "quantity": "1"
+          "action": "remove"
         },
         {
           "seed_key": "Produce:fresh ginger",
@@ -1232,8 +1183,7 @@
           "previous_name": "Red onion",
           "previous_category": "Produce",
           "previous_quantity": "1",
-          "action": "update",
-          "quantity": "½ (Italian chopped salad)"
+          "action": "remove"
         },
         {
           "seed_key": "Produce:roma tomatoes",
@@ -1423,6 +1373,77 @@
           "previous_quantity": "Optional: 1 dozen beyond 34 regular recipe eggs",
           "action": "update",
           "quantity": "Optional: 1 dozen beyond 31 regular recipe eggs"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-pizza-salad-cancelled",
+      "changes": [
+        {
+          "seed_key": "Produce:cherry tomatoes",
+          "previous_name": "Cherry tomatoes",
+          "previous_category": "Produce",
+          "previous_quantity": "1 pint",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Produce:cucumber",
+          "previous_name": "Cucumber",
+          "previous_category": "Produce",
+          "previous_quantity": "1",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Produce:red onion",
+          "previous_name": "Red onion",
+          "previous_category": "Produce",
+          "previous_quantity": "½ (Italian chopped salad)",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Produce:romaine lettuce",
+          "previous_name": "Romaine lettuce",
+          "previous_category": "Produce",
+          "previous_quantity": "1 head",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Dairy:parmesan",
+          "previous_name": "Parmesan",
+          "previous_category": "Dairy",
+          "previous_quantity": "7 oz (buy 8-oz wedge)",
+          "action": "update",
+          "quantity": "6 oz (buy 8-oz wedge)"
+        },
+        {
+          "seed_key": "Canned and jarred:pepperoncini",
+          "previous_name": "Pepperoncini",
+          "previous_category": "Canned and jarred",
+          "previous_quantity": "0.25 cup",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Sauces and condiments:red wine vinegar",
+          "previous_name": "Red wine vinegar",
+          "previous_category": "Sauces and condiments",
+          "previous_quantity": "2 tbsp",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Pantry check:dried oregano",
+          "previous_name": "Dried oregano",
+          "previous_category": "Pantry check",
+          "previous_quantity": "2.5 tsp",
+          "action": "update",
+          "quantity": "2 tsp"
+        },
+        {
+          "seed_key": "Pantry check:olive oil",
+          "previous_name": "Olive oil",
+          "previous_category": "Pantry check",
+          "previous_quantity": "14 tbsp (just under 1 cup)",
+          "action": "update",
+          "quantity": "11 tbsp (just under ¾ cup)"
         }
       ]
     }
