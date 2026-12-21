@@ -92,14 +92,6 @@
     },
     {
       "category": "Produce",
-      "name": "Potatoes (pierogi filling)",
-      "quantity": "5 lb (family recipe)",
-      "sort_order": 20,
-      "source": "weekly-plan",
-      "seed_key": "Produce:potatoes (pierogi filling)"
-    },
-    {
-      "category": "Produce",
       "name": "Rainbow carrots",
       "quantity": "2 lb",
       "sort_order": 21,
@@ -125,7 +117,7 @@
     {
       "category": "Produce",
       "name": "Russet potatoes",
-      "quantity": "2½ lb (gratin; if using russets for pierogi, combined 7½ lb)",
+      "quantity": "2½ lb (gratin only)",
       "sort_order": 25,
       "source": "weekly-plan",
       "seed_key": "Produce:russet potatoes"
@@ -237,7 +229,7 @@
     {
       "category": "Dairy",
       "name": "Large eggs",
-      "quantity": "34 regular eggs (buy 3 dozen; optional extra for breakfast)",
+      "quantity": "31 regular eggs (buy 3 dozen; optional extra for breakfast)",
       "sort_order": 42,
       "source": "weekly-plan",
       "seed_key": "Dairy:large eggs"
@@ -285,7 +277,7 @@
     {
       "category": "Dairy",
       "name": "Sour cream",
-      "quantity": "16 oz + ¾ cup (approx. 22 oz; buy 2 × 16-oz tubs)",
+      "quantity": "¾ cup (approx. 6 oz; buy one 8-oz tub)",
       "sort_order": 48,
       "source": "weekly-plan",
       "seed_key": "Dairy:sour cream"
@@ -297,14 +289,6 @@
       "sort_order": 49,
       "source": "weekly-plan",
       "seed_key": "Dairy:unsalted butter"
-    },
-    {
-      "category": "Dairy",
-      "name": "Velveeta cheese",
-      "quantity": "1 lb",
-      "sort_order": 50,
-      "source": "weekly-plan",
-      "seed_key": "Dairy:velveeta cheese"
     },
     {
       "category": "Dairy",
@@ -389,7 +373,7 @@
     {
       "category": "Bread, pasta and rice",
       "name": "All-purpose flour",
-      "quantity": "3,335 g maximum (7.35 lb; buy two 5-lb bags; includes up to 850 g for beignets; Gold Medal/Pillsbury unbleached)",
+      "quantity": "2,442 g maximum (5.38 lb; buy one 5-lb bag plus at least 175 g extra; includes up to 850 g for beignets; Gold Medal/Pillsbury unbleached)",
       "sort_order": 63,
       "source": "weekly-plan",
       "seed_key": "Bread, pasta and rice:all-purpose flour"
@@ -541,7 +525,7 @@
     {
       "category": "Pantry check",
       "name": "Baking spray",
-      "quantity": "1 can (shared cake and pierogi racks)",
+      "quantity": "1 can (cake; check pantry)",
       "sort_order": 89,
       "source": "weekly-plan",
       "seed_key": "Pantry check:baking spray"
@@ -549,7 +533,7 @@
     {
       "category": "Pantry check",
       "name": "Black pepper",
-      "quantity": "8½ tsp total",
+      "quantity": "7 tsp total",
       "sort_order": 90,
       "source": "weekly-plan",
       "seed_key": "Pantry check:black pepper"
@@ -749,7 +733,7 @@
     {
       "category": "Pantry check",
       "name": "Table salt",
-      "quantity": "3¾ tsp + 1½ tbsp + pinch",
+      "quantity": "3¾ tsp + pinch",
       "sort_order": 117,
       "source": "weekly-plan",
       "seed_key": "Pantry check:table salt"
@@ -997,7 +981,7 @@
     {
       "category": "Optional lunches and breakfast",
       "name": "Extra breakfast eggs",
-      "quantity": "Optional: 1 dozen beyond 34 regular recipe eggs",
+      "quantity": "Optional: 1 dozen beyond 31 regular recipe eggs",
       "sort_order": 148,
       "source": "weekly-plan",
       "seed_key": "Optional lunches and breakfast:extra breakfast eggs"
@@ -1104,7 +1088,7 @@
           "previous_category": "Dairy",
           "previous_quantity": "36 regular eggs (3 dozen; optional extra for breakfast)",
           "action": "update",
-          "quantity": "34 regular eggs (buy 3 dozen; optional extra for breakfast)"
+          "quantity": "31 regular eggs (buy 3 dozen; optional extra for breakfast)"
         },
         {
           "seed_key": "Canned and jarred:chicken stock",
@@ -1126,7 +1110,7 @@
           "previous_category": "Bread, pasta and rice",
           "previous_quantity": "3,395 g maximum (7.49 lb; buy two 5-lb bags; includes up to 850 g for beignets; Gold Medal/Pillsbury unbleached)",
           "action": "update",
-          "quantity": "3,335 g maximum (7.35 lb; buy two 5-lb bags; includes up to 850 g for beignets; Gold Medal/Pillsbury unbleached)"
+          "quantity": "2,442 g maximum (5.38 lb; buy one 5-lb bag plus at least 175 g extra; includes up to 850 g for beignets; Gold Medal/Pillsbury unbleached)"
         },
         {
           "seed_key": "Bread, pasta and rice:jasmine rice",
@@ -1201,7 +1185,7 @@
           "previous_category": "Optional lunches and breakfast",
           "previous_quantity": "Optional: 1 dozen beyond 36 regular recipe eggs",
           "action": "update",
-          "quantity": "Optional: 1 dozen beyond 34 regular recipe eggs"
+          "quantity": "Optional: 1 dozen beyond 31 regular recipe eggs"
         }
       ]
     },
@@ -1287,7 +1271,7 @@
           "previous_category": "Dairy",
           "previous_quantity": "16 oz + 1¼ cups (approx. 26 oz; buy 2 × 16-oz tubs)",
           "action": "update",
-          "quantity": "16 oz + ¾ cup (approx. 22 oz; buy 2 × 16-oz tubs)"
+          "quantity": "¾ cup (approx. 6 oz; buy one 8-oz tub)"
         },
         {
           "seed_key": "Dairy:unsalted butter",
@@ -1324,7 +1308,7 @@
           "previous_category": "Pantry check",
           "previous_quantity": "9 tsp total",
           "action": "update",
-          "quantity": "8½ tsp total"
+          "quantity": "7 tsp total"
         },
         {
           "seed_key": "Pantry check:chili powder",
@@ -1356,6 +1340,89 @@
           "previous_quantity": "81 g + 9½ tsp (buy/check supply; dry brines by weight)",
           "action": "update",
           "quantity": "81 g + 8½ tsp (buy/check supply; dry brines by weight)"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-pierogi-completed",
+      "changes": [
+        {
+          "seed_key": "Produce:potatoes (pierogi filling)",
+          "previous_name": "Potatoes (pierogi filling)",
+          "previous_category": "Produce",
+          "previous_quantity": "5 lb (family recipe)",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Produce:russet potatoes",
+          "previous_name": "Russet potatoes",
+          "previous_category": "Produce",
+          "previous_quantity": "2½ lb (gratin; if using russets for pierogi, combined 7½ lb)",
+          "action": "update",
+          "quantity": "2½ lb (gratin only)"
+        },
+        {
+          "seed_key": "Dairy:large eggs",
+          "previous_name": "Large eggs",
+          "previous_category": "Dairy",
+          "previous_quantity": "34 regular eggs (buy 3 dozen; optional extra for breakfast)",
+          "action": "update",
+          "quantity": "31 regular eggs (buy 3 dozen; optional extra for breakfast)"
+        },
+        {
+          "seed_key": "Dairy:sour cream",
+          "previous_name": "Sour cream",
+          "previous_category": "Dairy",
+          "previous_quantity": "16 oz + ¾ cup (approx. 22 oz; buy 2 × 16-oz tubs)",
+          "action": "update",
+          "quantity": "¾ cup (approx. 6 oz; buy one 8-oz tub)"
+        },
+        {
+          "seed_key": "Dairy:velveeta cheese",
+          "previous_name": "Velveeta cheese",
+          "previous_category": "Dairy",
+          "previous_quantity": "1 lb",
+          "action": "remove"
+        },
+        {
+          "seed_key": "Bread, pasta and rice:all-purpose flour",
+          "previous_name": "All-purpose flour",
+          "previous_category": "Bread, pasta and rice",
+          "previous_quantity": "3,335 g maximum (7.35 lb; buy two 5-lb bags; includes up to 850 g for beignets; Gold Medal/Pillsbury unbleached)",
+          "action": "update",
+          "quantity": "2,442 g maximum (5.38 lb; buy one 5-lb bag plus at least 175 g extra; includes up to 850 g for beignets; Gold Medal/Pillsbury unbleached)"
+        },
+        {
+          "seed_key": "Pantry check:baking spray",
+          "previous_name": "Baking spray",
+          "previous_category": "Pantry check",
+          "previous_quantity": "1 can (shared cake and pierogi racks)",
+          "action": "update",
+          "quantity": "1 can (cake; check pantry)"
+        },
+        {
+          "seed_key": "Pantry check:black pepper",
+          "previous_name": "Black pepper",
+          "previous_category": "Pantry check",
+          "previous_quantity": "8½ tsp total",
+          "action": "update",
+          "quantity": "7 tsp total"
+        },
+        {
+          "seed_key": "Pantry check:table salt",
+          "previous_name": "Table salt",
+          "previous_category": "Pantry check",
+          "previous_quantity": "3¾ tsp + 1½ tbsp + pinch",
+          "action": "update",
+          "quantity": "3¾ tsp + pinch"
+        },
+        {
+          "seed_key": "Optional lunches and breakfast:extra breakfast eggs",
+          "previous_name": "Extra breakfast eggs",
+          "previous_category": "Optional lunches and breakfast",
+          "previous_quantity": "Optional: 1 dozen beyond 34 regular recipe eggs",
+          "action": "update",
+          "quantity": "Optional: 1 dozen beyond 31 regular recipe eggs"
         }
       ]
     }

@@ -1,6 +1,6 @@
 # Wegmans Christmas Week Grocery List — December 19–25, 2026
 
-Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monday; Saturday taco dinner completed and its ingredients removed. Check pantry before shopping. Roast and shoulder already owned. Punch quantities incomplete.
+Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monday; Saturday taco dinner and Sunday pierogi production completed; their ingredient portions removed. Check pantry before shopping. Roast and shoulder already owned. Punch quantities incomplete.
 
 ## Produce
 - [ ] Cherry tomatoes — 1 pint
@@ -14,11 +14,10 @@ Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monda
 - [ ] Green beans — 1.5 lb
 - [ ] Lemon — 3
 - [ ] Orange — 1
-- [ ] Potatoes (pierogi filling) — 5 lb (family recipe)
 - [ ] Rainbow carrots — 2 lb
 - [ ] Red onion — ½ (Italian chopped salad)
 - [ ] Romaine lettuce — 1 head
-- [ ] Russet potatoes — 2½ lb (gratin; if using russets for pierogi, combined 7½ lb)
+- [ ] Russet potatoes — 2½ lb (gratin only)
 - [ ] Shallots — 3
 - [ ] Vanilla bean — 1 whole bean (crème brûlée)
 - [ ] Yellow onions — 2
@@ -36,15 +35,14 @@ Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monda
 - [ ] Crème fraîche — 12 oz (cake; buy 2 × 8-oz tubs if needed)
 - [ ] Gruyère — 16 oz (10 oz gratin + 6 oz mac & cheese)
 - [ ] Heavy cream — 9 cups (72 fl oz; buy 2 quarts + 1 pint)
-- [ ] Large eggs — 34 regular eggs (buy 3 dozen; optional extra for breakfast)
+- [ ] Large eggs — 31 regular eggs (buy 3 dozen; optional extra for breakfast)
 - [ ] Monterey Jack — 12 oz (8 oz pizza + 4 oz mac)
 - [ ] Parmesan — 7 oz (buy 8-oz wedge)
 - [ ] Pasteurized large eggs — 10 in-shell pasteurized eggs (cake mousse; buy 1 dozen; do not use unpasteurized raw whites)
 - [ ] Salted butter — 8 oz (2 sticks, shortbread)
 - [ ] Sharp cheddar — 10 oz
-- [ ] Sour cream — 16 oz + ¾ cup (approx. 22 oz; buy 2 × 16-oz tubs)
+- [ ] Sour cream — ¾ cup (approx. 6 oz; buy one 8-oz tub)
 - [ ] Unsalted butter — 74.24 oz (4.64 lb; buy 5 × 1-lb boxes)
-- [ ] Velveeta cheese — 1 lb
 - [ ] Whole milk — 14¼ cups (114 fl oz; buy 1 gallon; extra for drinks)
 - [ ] Wisconsin brick cheese or low-moisture mozzarella — 16 oz
 
@@ -59,7 +57,7 @@ Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monda
 - [ ] Whole berry cranberry sauce — 0.5 cup
 
 ## Bread, pasta and rice
-- [ ] All-purpose flour — 3,335 g maximum (7.35 lb; buy two 5-lb bags; includes up to 850 g for beignets; Gold Medal/Pillsbury unbleached)
+- [ ] All-purpose flour — 2,442 g maximum (5.38 lb; buy one 5-lb bag plus at least 175 g extra; includes up to 850 g for beignets; Gold Medal/Pillsbury unbleached)
 - [ ] Bread flour — 1,167 g (2.57 lb; one 5-lb bag)
 - [ ] Elbow macaroni — 1 lb
 - [ ] Hawaiian sweet rolls — 12 (1 package; optional second for leftovers)
@@ -82,8 +80,8 @@ Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monda
 - [ ] Applewood or cherrywood chunks — 3 chunks (check existing supply)
 - [ ] Baking powder — 3.5 tsp
 - [ ] Baking soda — 3.5 tsp
-- [ ] Baking spray — 1 can (shared cake and pierogi racks)
-- [ ] Black pepper — 8½ tsp total
+- [ ] Baking spray — 1 can (cake; check pantry)
+- [ ] Black pepper — 7 tsp total
 - [ ] Brewed coffee — 1¼ cups (cake; brew from pantry)
 - [ ] Brown sugar — 1⅚ cups + 2 tbsp + 325 g (approx. 1.6 lb; buy 2-lb bag)
 - [ ] Cornstarch — 1.5 tsp
@@ -108,7 +106,7 @@ Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monda
 - [ ] Sliced almonds — 0.5 cup
 - [ ] Smoked paprika — 3 tbsp
 - [ ] Standing rib roast (already purchased) — 8.5 lb bone-in — owned; do not repurchase; verify thaw
-- [ ] Table salt — 3¾ tsp + 1½ tbsp + pinch
+- [ ] Table salt — 3¾ tsp + pinch
 - [ ] Turbinado sugar — 8 tsp (crème brûlée; check pantry)
 - [ ] Vanilla extract — 8 tsp (2 tbsp + 2 tsp)
 
@@ -143,7 +141,7 @@ Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monda
 ## Optional lunches and breakfast
 - [ ] Bacon — Optional: 1 lb for Christmas breakfast
 - [ ] Deli turkey/ham and provolone — Optional: 1–1½ lb deli meat + 8 oz cheese for sandwich lunches
-- [ ] Extra breakfast eggs — Optional: 1 dozen beyond 34 regular recipe eggs
+- [ ] Extra breakfast eggs — Optional: 1 dozen beyond 31 regular recipe eggs
 - [ ] Orange juice — Optional: 1 carton for breakfast
 - [ ] Sandwich bread or extra rolls — Optional: 1 loaf or 1 package for lunch
 - [ ] Seasonal fruit — Optional: 1–2 lb for snacks/lunch
