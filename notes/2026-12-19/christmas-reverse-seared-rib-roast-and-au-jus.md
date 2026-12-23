@@ -53,3 +53,5 @@ Detailed holiday rib roast preparation with dry brine, low roasting, final crust
 **Prep:** Timing is an estimate; USDA guidance: https://www.foodsafety.gov/food-safety-charts/meat-poultry-charts. Keep a separate instant-read thermometer available. The side recipes are linked from the weekly menu.
 
 [Original source](https://www.seriouseats.com/how-to-make-perfect-prime-rib-for-christmas-dinner)
+
+Christmas potato side: [Thomas Keller’s Potato Pavé](thomas-keller-potato-pave.md) — bake and press Christmas Eve, then pan-sear just before serving.

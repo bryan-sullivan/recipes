@@ -1,19 +1,20 @@
 # Wegmans Christmas Week Grocery List — December 19–25, 2026
 
-Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monday; Saturday taco dinner and Sunday pierogi production completed; their ingredient portions removed. Pizza side salad cancelled; two pizzas unchanged. Check pantry before shopping. Roast and shoulder already owned. Punch quantities incomplete.
+Updated December 22: Christmas potato pavé replaces Gruyère dauphinoise; changes include chives, ½ lb more russets, and less cream and Gruyère. December 21 changes: chicken katsu curry cancelled; Detroit pizza moved to Monday; Saturday taco dinner and Sunday pierogi production completed; their ingredient portions removed. Pizza side salad cancelled; two pizzas unchanged. Check pantry before shopping. Roast and shoulder already owned. Punch quantities incomplete.
 
 ## Produce
 - [ ] Flat-leaf parsley — 1 bunch
 - [ ] Fresh basil — 1 bunch
+- [ ] Fresh chives — 1 small bunch/package (about 1 tbsp for pavé)
 - [ ] Fresh pineapple — 1
 - [ ] Fresh rosemary — 3 sprigs (1 package)
-- [ ] Fresh thyme — 10 sprigs plus 2 tsp leaves (1–2 packages)
+- [ ] Fresh thyme — 12 sprigs (1–2 packages)
 - [ ] Garlic — 25 cloves plus 1 whole bulb (buy 4–5 bulbs)
 - [ ] Green beans — 1.5 lb
 - [ ] Lemon — 3
 - [ ] Orange — 1
 - [ ] Rainbow carrots — 2 lb
-- [ ] Russet potatoes — 2½ lb (gratin only)
+- [ ] Russet potatoes — 3 lb (pavé)
 - [ ] Shallots — 3
 - [ ] Vanilla bean — 1 whole bean (crème brûlée)
 - [ ] Yellow onions — 2
@@ -29,8 +30,8 @@ Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monda
 - [ ] Buttermilk — 2 cups (1 pint; family cornbread only)
 - [ ] Cream cheese — 8 oz (optional tea ring frosting)
 - [ ] Crème fraîche — 12 oz (cake; buy 2 × 8-oz tubs if needed)
-- [ ] Gruyère — 16 oz (10 oz gratin + 6 oz mac & cheese)
-- [ ] Heavy cream — 9 cups (72 fl oz; buy 2 quarts + 1 pint)
+- [ ] Gruyère — 6 oz (mac & cheese only)
+- [ ] Heavy cream — 8½ cups (68 fl oz; buy 2 quarts + 1 pint)
 - [ ] Large eggs — 31 regular eggs (buy 3 dozen; optional extra for breakfast)
 - [ ] Monterey Jack — 12 oz (8 oz pizza + 4 oz mac)
 - [ ] Parmesan — 6 oz (buy 8-oz wedge)
@@ -38,7 +39,7 @@ Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monda
 - [ ] Salted butter — 8 oz (2 sticks, shortbread)
 - [ ] Sharp cheddar — 10 oz
 - [ ] Sour cream — ¾ cup (approx. 6 oz; buy one 8-oz tub)
-- [ ] Unsalted butter — 74.24 oz (4.64 lb; buy 5 × 1-lb boxes)
+- [ ] Unsalted butter — 75.74 oz (4.73 lb; buy 5 × 1-lb boxes)
 - [ ] Whole milk — 14¼ cups (114 fl oz; buy 1 gallon; extra for drinks)
 - [ ] Wisconsin brick cheese or low-moisture mozzarella — 16 oz
 
@@ -75,7 +76,7 @@ Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monda
 - [ ] Baking powder — 3.5 tsp
 - [ ] Baking soda — 3.5 tsp
 - [ ] Baking spray — 1 can (cake; check pantry)
-- [ ] Black pepper — 7 tsp total
+- [ ] Black pepper — 7¼ tsp total, plus to taste
 - [ ] Brewed coffee — 1¼ cups (cake; brew from pantry)
 - [ ] Brown sugar — 1⅚ cups + 2 tbsp + 325 g (approx. 1.6 lb; buy 2-lb bag)
 - [ ] Cornstarch — 1.5 tsp
@@ -88,7 +89,7 @@ Updated December 21: chicken katsu curry cancelled; Detroit pizza moved to Monda
 - [ ] Instant yeast — 17 g (3 packets)
 - [ ] Kosher salt — 81 g + 8½ tsp (buy/check supply; dry brines by weight)
 - [ ] Lump charcoal — 1 bag (check existing supply)
-- [ ] Neutral oil — 2 qt + ½ cup; buy 3 qt or 1 gallon if needed (beignets); + ½ cup if using for Yorkshire
+- [ ] Neutral oil — 2 qt + ½ cup + 2–3 tbsp (beignets and pavé); buy 3 qt or 1 gallon if needed; + ½ cup if using for Yorkshire
 - [ ] Neutral oil or beef drippings — ½ cup (Yorkshire puddings; choose either; drippings from roast preferred)
 - [ ] Olive oil — 11 tbsp (just under ¾ cup)
 - [ ] Onion powder — 2.5 tsp

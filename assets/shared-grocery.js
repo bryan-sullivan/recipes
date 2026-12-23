@@ -594,9 +594,31 @@
   async function applyPlanRevisions() {
     if (!state.list || !Array.isArray(weeklyPlan.revisions) || !weeklyPlan.revisions.length) return;
     const result = await db.from("grocery_items").select("id,name,category,quantity,source,seed_key,checked")
-      .eq("list_id", state.list.id).eq("source", "weekly-plan").eq("checked", false);
+      .eq("list_id", state.list.id);
     if (result.error) throw result.error;
-    const current = new Map((result.data || []).map(item => [item.seed_key, item]));
+    const current = new Map((result.data || []).filter(item => item.source === "weekly-plan").map(item => [item.seed_key, item]));
+    // Add a new ingredient only while an untouched seed row shows this revision is pending.
+    // Existing manual/checked rows are preserved, and a fully reconciled list is never reseeded.
+    for (const revision of weeklyPlan.revisions) {
+      if (!Array.isArray(revision.add_items) || !revision.add_items.length) continue;
+      const changedKeys = new Set((revision.changes || []).map(change => change.seed_key));
+      const pending = weeklyPlan.revisions.some(prior => (prior.changes || []).some(change => {
+        const item = current.get(change.seed_key);
+        return changedKeys.has(change.seed_key) && item && !item.checked && item.name === change.previous_name &&
+          item.category === change.previous_category && item.quantity === change.previous_quantity;
+      }));
+      if (!pending) continue;
+      const rows = weeklyPlan.items.filter(item => revision.add_items.includes(item.seed_key) &&
+        !(result.data || []).some(existing => existing.seed_key === item.seed_key ||
+          existing.name.trim().toLowerCase() === item.name.trim().toLowerCase()))
+        .map(item => ({ list_id: state.list.id, name: item.name, category: item.category,
+          quantity: item.quantity, sort_order: item.sort_order, source: item.source,
+          seed_key: item.seed_key, created_by: state.user.id }));
+      if (rows.length) {
+        const inserted = await db.from("grocery_items").upsert(rows, { onConflict: "list_id,seed_key", ignoreDuplicates: true });
+        if (inserted.error) throw inserted.error;
+      }
+    }
     for (const revision of weeklyPlan.revisions) {
       if (!Array.isArray(revision.changes)) continue;
       for (const change of revision.changes) {

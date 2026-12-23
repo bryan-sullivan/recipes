@@ -10,7 +10,7 @@
 - Tuesday: [The Bear Spaghetti Pomodoro with Meatballs and Garlic Bread](the-bear-pasta-pomodoro-with-meatballs-and-garlic-bread.md) — Welcome dinner for four; homemade meatballs and garlic bread. (80 min · stovetop + oven)
 - Wednesday: [Kamado Pulled Pork BBQ Feast](kamado-smoked-pulled-pork-hawaiian-rolls.md) — 9.7 lb shoulder, Hawaiian rolls, purchased coleslaw and potato salad, mac and cheese, family cornbread. (12–16+ hr · Kamado and oven)
 - Thursday: [Family Pierogi — Christmas Eve](family-pierogi.md) — Sunday-made frozen pierogi; no additional sides. Dessert: ATK crème brûlée. (Family recipe · stovetop)
-- Friday: [Christmas Reverse-Seared Rib Roast Feast](christmas-reverse-seared-rib-roast-and-au-jus.md) — 8.5 lb bone-in rib roast, potato dauphinoise, green beans almondine, rainbow carrots, Yorkshire puddings, jus and horseradish; punch and The Bear cake. (4½–6 hr estimated + rest/sear · double oven)
+- Friday: [Christmas Reverse-Seared Rib Roast Feast](christmas-reverse-seared-rib-roast-and-au-jus.md) — 8.5 lb bone-in rib roast, potato pavé, green beans almondine, rainbow carrots, Yorkshire puddings, jus and horseradish; punch and The Bear cake. (4½–6 hr estimated + rest/sear · double oven)
 
 ## Wednesday sides
 - [Three-Cheese Baked Mac and Cheese](three-cheese-baked-mac-and-cheese.md)
@@ -19,7 +19,7 @@
 - [America’s Test Kitchen Classic Crème Brûlée](atk-classic-creme-brulee.md)
 
 ## Christmas dinner sides and dessert
-- [Gruyère Potato Dauphinoise](gruyere-potato-dauphinoise.md)
+- [Thomas Keller’s Potato Pavé](thomas-keller-potato-pave.md)
 - [Brown Butter Green Beans Almondine](brown-butter-green-beans-almondine.md)
 - [Maple-Thyme Roasted Rainbow Carrots](maple-thyme-roasted-rainbow-carrots.md)
 - [Overnight Yorkshire Puddings](overnight-yorkshire-puddings.md)
@@ -56,7 +56,7 @@
 All times Eastern; dinner 5:30 p.m. These are approximate windows; keep temperature and food safety ahead of the clock. Two ovens and family helpers enable parallel tasks.
 
 ### Saturday, December 19 — Shopping, make-ahead snacks and smash tacos
-- **9:00–11:30 a.m.** — Shop/inventory. Clear refrigerator shelf and freezer space for ~130 pierogi, the mousse cake and gratin. Check shoulder and rib roast thawing on separate rimmed trays; verify sale/use-by dates. Make sure charcoal, wood, probes, torch fuel, frying oil, cake pans, pasta machine, racks, pizza pans and a tall covered cake carrier are ready.
+- **9:00–11:30 a.m.** — Shop/inventory. Clear refrigerator shelf and freezer space for ~130 pierogi, the mousse cake and pavé. Check shoulder and rib roast thawing on separate rimmed trays; verify sale/use-by dates. Make sure charcoal, wood, probes, torch fuel, frying oil, cake pans, pasta machine, racks, pizza pans and a tall covered cake carrier are ready.
 - **12:30–1:45 p.m.** — Make [Chex mix](homemade-chex-party-mix.md) and [candied pecans](cinnamon-candied-pecans.md) at 250°F (two ovens or separate racks); stir every 15 minutes. Cool fully, package airtight.
 - **2:00–2:20 p.m.** — Mix [shortbread](family-shortbread.md) dough, press into 11×7 pan, cover and refrigerate overnight for individual cookies. If using a molded pan, simply make/bake tomorrow.
 - **4:40–5:00 p.m.** — Chop pico, mix lime crema and make guacamole. Portion 80/20 beef and prepare tortillas, cheese and corn.
@@ -106,19 +106,19 @@ All times Eastern; dinner 5:30 p.m. These are approximate windows; keep temperat
 - **5:00–5:25 p.m.** — Pull pork, stir in pan juices, toast Hawaiian rolls. Set out cold deli sides just before dinner; serve sauces and hot sides.
 - **5:30 p.m.** — Dinner. No crème brûlée tonight. Refrigerate leftovers in shallow containers promptly.
 - **6:30–7:30 p.m.** — Make **[The Bear chocolate mousse](the-bear-chocolate-cake.md)** using pasteurized eggs; heat yolk mixture to 160°F, whip whites and cream separately, fold together. Cover and refrigerate at ≤40°F by 7:30 p.m. for the required 8–24 hour set; assemble cake Thursday after layers cool.
-- **7:30–8:00 p.m.** — Dry-brine the thawed, unseasoned [8.5-lb bone-in rib roast](christmas-reverse-seared-rib-roast-and-au-jus.md) with about 29 g kosher salt; leave bones on, uncovered on rack over rimmed tray on lowest refrigerator shelf. Check refrigerator space for tomorrow’s cake, gratin and custards.
+- **7:30–8:00 p.m.** — Dry-brine the thawed, unseasoned [8.5-lb bone-in rib roast](christmas-reverse-seared-rib-roast-and-au-jus.md) with about 29 g kosher salt; leave bones on, uncovered on rack over rimmed tray on lowest refrigerator shelf. Check refrigerator space for tomorrow’s cake, pavé and custards.
 - **8:00–8:15 p.m.** — Wash mixer, measure dry cake ingredients separately, line cake pans if helpful. Clear counter and set out custard ramekins for Thursday. Do not set perishable ingredients out overnight.
 
 ### Thursday, December 24 — Crème brûlée, cake assembly, Christmas sides, frozen pierogi dinner
 - **8:00–9:15 a.m.** — Bake eight [ATK crème brûlée](atk-classic-creme-brulee.md) custards at 300°F in oven B; check centers at 25 minutes, bake until just set at 170–175°F. Remove ramekins from water bath and cool on rack; refrigerate covered as soon as cool, within 2 hours (target 10:30–11:00 a.m.) for ≥4 hours.
 - **8:45–9:40 a.m.** — Set out cake-layer eggs and crème fraîche shortly before use. Brew/cool coffee, sift dry ingredients; mix [cake batter](the-bear-chocolate-cake.md) and divide among three lined pans. Oven A: preheat 350°F.
 - **9:40–10:10 a.m.** — Bake cake layers 25–30 minutes. Cool in pans 10 minutes, turn onto racks and cool completely 1½–2 hours (target 12:15 p.m.).
-- **10:15–10:45 a.m.** — Prepare [potato dauphinoise](gruyere-potato-dauphinoise.md): slice potatoes, layer with garlic cream, thyme and Gruyère. Oven B: preheat 350°F once custards are out.
-- **10:45 a.m.–12:30 p.m.** — Bake gratin covered 75–90 min, then uncover, top with remaining Gruyère and bake 10–15 min until tender and browned. Cool promptly, cover and refrigerate within two hours. Confirm custards covered and chilling.
+- **10:05–10:45 a.m.** — Prepare [potato pavé](thomas-keller-potato-pave.md): thinly slice russets, coat in seasoned cream, and neatly layer with butter in a parchment-lined loaf pan. Oven B: preheat 350°F once custards are out.
+- **10:45 a.m.–12:35 p.m.** — Bake pavé, sealed with foil, about 110 minutes at 350°F until fully tender. At 12:35, rest 15 minutes, then press with foil-covered cardboard and weights; have a helper handle this while cake assembly starts. Cool promptly and refrigerate covered within two hours. Chill overnight. Confirm custards covered and chilling.
 - **12:00–12:30 p.m.** — Lunch break; check cake layers are fully cool. Soften frosting butter in advance (take out around 11:15 a.m.); sift icing sugar and cocoa, then whip frosting.
 - **12:30–1:30 p.m.** — Level cake layers; pipe frosting borders, fill twice with Wednesday’s cold mousse, stack and frost top/sides. Chill ≥15 minutes until set. Cover under tall cake dome/carrier without touching icing and refrigerate at ≤40°F overnight. Keep cake level, away from raw meat and strong odors.
 - **1:30–2:00 p.m.** — Blanch green beans, chill in ice bath, drain/dry and refrigerate; trim rainbow carrots and refrigerate. Mince shallots and herbs; store separately. Make horseradish cream now and chill.
-- **2:00–2:30 p.m.** — Check gratin is in refrigerator and label. Confirm punch juice amounts and ginger ale bottle size with family. Chill beverages, cream and other perishables.
+- **2:00–2:30 p.m.** — Check pavé is weighted, covered and chilling in refrigerator; label. Confirm punch juice amounts and ginger ale bottle size with family. Chill beverages, cream and other perishables.
 - **2:30–4:30 p.m.** — Buffer for family time, cleanup and setting table. Pierogi are already made and frozen—no new dough or filling today.
 - **4:40–5:25 p.m.** — Boil Sunday’s frozen, parboiled [pierogi](family-pierogi.md) in salted water in batches (about 10 minutes per batch or until cooked through; use two large pots if needed). Cook only dinner portion; keep remaining pierogi frozen. Serve hot.
 - **5:30 p.m.** — Christmas Eve dinner: pierogi only, no sides.
@@ -136,11 +136,13 @@ All times Eastern; dinner 5:30 p.m. These are approximate windows; keep temperat
 - **11:30 a.m.–12:00 p.m.** — Check roast trajectory without repeatedly opening oven. Set out lunch (leftovers or sandwiches) and snacks.
 - **12:15–12:40 p.m.** — Oven B: bake [cranberry pecan Brie](cranberry-pecan-baked-brie.md) at 350°F for 12–16 minutes; serve with crackers.
 - **2:30–3:10 p.m.** — Oven B: roast trimmed rainbow carrots at 400°F for 25–35 min; hold hot at ≥140°F, or chill promptly and reheat shortly before dinner. Check roast probe.
-- **3:15–4:15 p.m.** — Oven B: reheat fully baked dauphinoise, covered at 350°F until center reaches 165°F (30–45 min or as needed); uncover to refresh crust and hold hot ≥140°F. Check roast; increase oven A to 325°F if culinary reverse-sear roast is running late.
+- **3:15–4:15 p.m.** — Check roast; increase oven A to 325°F if culinary reverse-sear roast is running late. Keep pavé refrigerated; set out two skillets, oil, garlic, thyme, chives and a sharp knife for later.
 - **When roast reaches target / around 4:00–4:45 p.m.** — Remove roast to rest 30–60 minutes, tent loosely, monitor temperature; keep ≥140°F if early. Reserve drippings/fat, prepare jus with shallots and stock; keep hot. Bring chilled horseradish cream to table only near serving.
+- **4:20–4:50 p.m.** — Unmold chilled [potato pavé](thomas-keller-potato-pave.md), trim edges and cut into 12 portions. Allow about 30 minutes to take the chill off.
 - **4:40–5:00 p.m.** — Oven B: preheat to 450°F; heat muffin tin with fat 8–12 minutes. Re-whisk chilled Yorkshire batter. Oven A: preheat to 500–550°F for final sear when roast ready. Keep all tasks temperature-led.
+- **4:50–5:20 p.m.** — Pan-sear pavé in two skillets with neutral oil, garlic and thyme; flip carefully once crisp. Heat through to 165°F, garnish with chives and butter. Ideally delegate this to a helper.
 - **5:00–5:05 p.m.** — Fill hot muffin tin and bake [Yorkshires](overnight-yorkshire-puddings.md) 18–25 min without opening oven; serve immediately.
-- **5:05–5:25 p.m.** — Finish roast sear 6–10 min; verify final internal temperature 145°F and rest at least 3 min. Finish [green beans almondine](brown-butter-green-beans-almondine.md) in skillet; refresh carrots, check gratin. Assemble chilled punch using brandy-soaked fruit and confirmed family quantities, adding ginger ale/ice at the last moment.
+- **5:05–5:25 p.m.** — Finish roast sear 6–10 min; verify final internal temperature 145°F and rest at least 3 min. Finish [green beans almondine](brown-butter-green-beans-almondine.md) in skillet; refresh carrots; assign a helper to finish pavé in two skillets. Assemble chilled punch using brandy-soaked fruit and confirmed family quantities, adding ginger ale/ice at the last moment.
 - **5:25–5:30 p.m.** — Remove ribs as one rack, slice roast across grain. Plate hot sides, jus and horseradish; pull Yorkshires from oven as ready.
 - **5:30 p.m.** — Christmas dinner.
 - **6:15–6:45 p.m.** — About 20–30 minutes before dessert, remove covered chocolate cake from refrigerator, uncover and let frosting soften slightly. Slice and serve. Refrigerate remaining mousse cake promptly; do not leave out >2 hr total.

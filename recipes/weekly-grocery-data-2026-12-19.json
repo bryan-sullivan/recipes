@@ -20,6 +20,14 @@
     },
     {
       "category": "Produce",
+      "name": "Fresh chives",
+      "quantity": "1 small bunch/package (about 1 tbsp for pavé)",
+      "sort_order": 10,
+      "source": "weekly-plan",
+      "seed_key": "Produce:fresh chives"
+    },
+    {
+      "category": "Produce",
       "name": "Fresh pineapple",
       "quantity": "1",
       "sort_order": 11,
@@ -37,7 +45,7 @@
     {
       "category": "Produce",
       "name": "Fresh thyme",
-      "quantity": "10 sprigs plus 2 tsp leaves (1–2 packages)",
+      "quantity": "12 sprigs (1–2 packages)",
       "sort_order": 13,
       "source": "weekly-plan",
       "seed_key": "Produce:fresh thyme"
@@ -85,7 +93,7 @@
     {
       "category": "Produce",
       "name": "Russet potatoes",
-      "quantity": "2½ lb (gratin only)",
+      "quantity": "3 lb (pavé)",
       "sort_order": 25,
       "source": "weekly-plan",
       "seed_key": "Produce:russet potatoes"
@@ -181,7 +189,7 @@
     {
       "category": "Dairy",
       "name": "Gruyère",
-      "quantity": "16 oz (10 oz gratin + 6 oz mac & cheese)",
+      "quantity": "6 oz (mac & cheese only)",
       "sort_order": 40,
       "source": "weekly-plan",
       "seed_key": "Dairy:gruyère"
@@ -189,7 +197,7 @@
     {
       "category": "Dairy",
       "name": "Heavy cream",
-      "quantity": "9 cups (72 fl oz; buy 2 quarts + 1 pint)",
+      "quantity": "8½ cups (68 fl oz; buy 2 quarts + 1 pint)",
       "sort_order": 41,
       "source": "weekly-plan",
       "seed_key": "Dairy:heavy cream"
@@ -253,7 +261,7 @@
     {
       "category": "Dairy",
       "name": "Unsalted butter",
-      "quantity": "74.24 oz (4.64 lb; buy 5 × 1-lb boxes)",
+      "quantity": "75.74 oz (4.73 lb; buy 5 × 1-lb boxes)",
       "sort_order": 49,
       "source": "weekly-plan",
       "seed_key": "Dairy:unsalted butter"
@@ -485,7 +493,7 @@
     {
       "category": "Pantry check",
       "name": "Black pepper",
-      "quantity": "7 tsp total",
+      "quantity": "7¼ tsp total, plus to taste",
       "sort_order": 90,
       "source": "weekly-plan",
       "seed_key": "Pantry check:black pepper"
@@ -589,7 +597,7 @@
     {
       "category": "Pantry check",
       "name": "Neutral oil",
-      "quantity": "2 qt + ½ cup; buy 3 qt or 1 gallon if needed (beignets); + ½ cup if using for Yorkshire",
+      "quantity": "2 qt + ½ cup + 2–3 tbsp (beignets and pavé); buy 3 qt or 1 gallon if needed; + ½ cup if using for Yorkshire",
       "sort_order": 104,
       "source": "weekly-plan",
       "seed_key": "Pantry check:neutral oil"
@@ -1121,7 +1129,7 @@
           "previous_category": "Pantry check",
           "previous_quantity": "2 qt + 1½ cups + 1 tbsp; buy 3 qt or 1 gallon (katsu/beignets); + ½ cup if using for Yorkshire",
           "action": "update",
-          "quantity": "2 qt + ½ cup; buy 3 qt or 1 gallon if needed (beignets); + ½ cup if using for Yorkshire"
+          "quantity": "2 qt + ½ cup + 2–3 tbsp (beignets and pavé); buy 3 qt or 1 gallon if needed; + ½ cup if using for Yorkshire"
         },
         {
           "seed_key": "Pantry check:sesame seeds",
@@ -1229,7 +1237,7 @@
           "previous_category": "Dairy",
           "previous_quantity": "75.24 oz (4.70 lb; buy 5 × 1-lb boxes)",
           "action": "update",
-          "quantity": "74.24 oz (4.64 lb; buy 5 × 1-lb boxes)"
+          "quantity": "75.74 oz (4.73 lb; buy 5 × 1-lb boxes)"
         },
         {
           "seed_key": "Bread, pasta and rice:large flour burrito tortillas",
@@ -1258,7 +1266,7 @@
           "previous_category": "Pantry check",
           "previous_quantity": "9 tsp total",
           "action": "update",
-          "quantity": "7 tsp total"
+          "quantity": "7¼ tsp total, plus to taste"
         },
         {
           "seed_key": "Pantry check:chili powder",
@@ -1309,7 +1317,7 @@
           "previous_category": "Produce",
           "previous_quantity": "2½ lb (gratin; if using russets for pierogi, combined 7½ lb)",
           "action": "update",
-          "quantity": "2½ lb (gratin only)"
+          "quantity": "3 lb (pavé)"
         },
         {
           "seed_key": "Dairy:large eggs",
@@ -1356,7 +1364,7 @@
           "previous_category": "Pantry check",
           "previous_quantity": "8½ tsp total",
           "action": "update",
-          "quantity": "7 tsp total"
+          "quantity": "7¼ tsp total, plus to taste"
         },
         {
           "seed_key": "Pantry check:table salt",
@@ -1445,6 +1453,70 @@
           "action": "update",
           "quantity": "11 tbsp (just under ¾ cup)"
         }
+      ]
+    },
+    {
+      "id": "2026-12-22-potato-pave",
+      "changes": [
+        {
+          "seed_key": "Produce:fresh thyme",
+          "previous_name": "Fresh thyme",
+          "previous_category": "Produce",
+          "previous_quantity": "10 sprigs plus 2 tsp leaves (1–2 packages)",
+          "action": "update",
+          "quantity": "12 sprigs (1–2 packages)"
+        },
+        {
+          "seed_key": "Produce:russet potatoes",
+          "previous_name": "Russet potatoes",
+          "previous_category": "Produce",
+          "previous_quantity": "2½ lb (gratin only)",
+          "action": "update",
+          "quantity": "3 lb (pavé)"
+        },
+        {
+          "seed_key": "Dairy:gruyère",
+          "previous_name": "Gruyère",
+          "previous_category": "Dairy",
+          "previous_quantity": "16 oz (10 oz gratin + 6 oz mac & cheese)",
+          "action": "update",
+          "quantity": "6 oz (mac & cheese only)"
+        },
+        {
+          "seed_key": "Dairy:heavy cream",
+          "previous_name": "Heavy cream",
+          "previous_category": "Dairy",
+          "previous_quantity": "9 cups (72 fl oz; buy 2 quarts + 1 pint)",
+          "action": "update",
+          "quantity": "8½ cups (68 fl oz; buy 2 quarts + 1 pint)"
+        },
+        {
+          "seed_key": "Dairy:unsalted butter",
+          "previous_name": "Unsalted butter",
+          "previous_category": "Dairy",
+          "previous_quantity": "74.24 oz (4.64 lb; buy 5 × 1-lb boxes)",
+          "action": "update",
+          "quantity": "75.74 oz (4.73 lb; buy 5 × 1-lb boxes)"
+        },
+        {
+          "seed_key": "Pantry check:black pepper",
+          "previous_name": "Black pepper",
+          "previous_category": "Pantry check",
+          "previous_quantity": "7 tsp total",
+          "action": "update",
+          "quantity": "7¼ tsp total, plus to taste"
+        },
+        {
+          "seed_key": "Pantry check:neutral oil",
+          "previous_name": "Neutral oil",
+          "previous_category": "Pantry check",
+          "previous_quantity": "2 qt + ½ cup; buy 3 qt or 1 gallon if needed (beignets); + ½ cup if using for Yorkshire",
+          "action": "update",
+          "quantity": "2 qt + ½ cup + 2–3 tbsp (beignets and pavé); buy 3 qt or 1 gallon if needed; + ½ cup if using for Yorkshire"
+        }
+      ],
+      "add_items": [
+        "Produce:fresh chives"
       ]
     }
   ]
